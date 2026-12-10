@@ -1,0 +1,861 @@
+{
+  "version": "local-apk-demo-1.0",
+  "input_apk": "D:\\EviDroid_Project\\datasets\\sms_controls_20261203\\FossifyOrg\\messages-27-foss-release.apk",
+  "apk_sha256": "76cb0756d22fae9b8b24683d550d7391963b9b856d331dd536f74de8bf628674",
+  "source_receipt": "D:\\EviDroid_Project\\datasets\\sms_controls_20261203\\FossifyOrg\\record.json",
+  "source_receipt_sha256": "b53786c6e186a8bc8d027073d57069e4e19af9940bb1d0521a7fd85e172eec1a",
+  "control_catalog_sha256": "eed27232bfb3e4fe00cb2d7fc86b3829a23f721eaf91d86a981f8166274d5953",
+  "release": "https://github.com/FossifyOrg/Messages/releases/tag/1.10.3",
+  "source_revision": "60f3557be0cb5d8dfe472f2434a224236eb6620a",
+  "license": "GPL-3.0",
+  "provenance_note": "Previously exposed open-source legitimate SMS control; benign intention is not independently certified malware-free gold.",
+  "analysis": "Fresh offline Manifest dumps from local APK; no install or execution; DEX NOT_SCANNED",
+  "model_called": false,
+  "claim_origin": "DETERMINISTIC_RECORD_COPY; wrong candidate is deliberate demo mutation",
+  "cross_tool_declarations_match": true,
+  "commands": [
+    [
+      "C:\\Users\\Duy\\AppData\\Local\\Android\\Sdk\\build-tools\\36.0.0\\aapt.exe",
+      "dump",
+      "xmltree",
+      "D:\\EviDroid_Project\\datasets\\sms_controls_20261203\\FossifyOrg\\messages-27-foss-release.apk",
+      "AndroidManifest.xml"
+    ],
+    [
+      "C:\\Users\\Duy\\AppData\\Local\\Android\\Sdk\\build-tools\\36.0.0\\aapt2.exe",
+      "dump",
+      "xmltree",
+      "D:\\EviDroid_Project\\datasets\\sms_controls_20261203\\FossifyOrg\\messages-27-foss-release.apk",
+      "--file",
+      "AndroidManifest.xml"
+    ]
+  ],
+  "tool_sha256": {
+    "aapt.exe": "c528418af0c5152650d9532485f371e8eed98e1436d1ab1a197580b97917b561",
+    "aapt2.exe": "babf3122e515ddb954c5ac4669e085ce990536c035e3072de30127bddd6e3608"
+  },
+  "case": {
+    "case_id": "FOSSIFY_LOCAL_CONTROL_M4A",
+    "evidence": [
+      {
+        "evidence_id": "MR_f267af82d3dac78270195ea2215863bc27b700f775783e5f87d6134c69643500",
+        "kind": "manifest_receiver_declaration",
+        "tool_line": 436,
+        "source": "AndroidManifest.xml",
+        "source_identity": "76cb0756d22fae9b8b24683d550d7391963b9b856d331dd536f74de8bf628674",
+        "source_identity_kind": "caller_supplied_source_identity",
+        "artifact_sha256": "cb199f9d700e39f07372e90b823bfab4cecfd7a3c78b7d3b4e00f6a333d35b0b",
+        "path": "/manifest/application[1]/receiver[1]",
+        "binary_xml_line": 436,
+        "name_raw": "org.fossify.messages.receivers.SmsStatusSentReceiver",
+        "name_normalized": "org.fossify.messages.receivers.SmsStatusSentReceiver",
+        "filters": [],
+        "attributes": {
+          "android:name": {
+            "value": "org.fossify.messages.receivers.SmsStatusSentReceiver",
+            "raw": "\"org.fossify.messages.receivers.SmsStatusSentReceiver\" (Raw: \"org.fossify.messages.receivers.SmsStatusSentReceiver\")",
+            "tool_line": 437
+          }
+        },
+        "application_permission": null,
+        "actions": [],
+        "sms_actions": []
+      },
+      {
+        "evidence_id": "MR_ffffab4c98d842401df06fa7b516cf1b3ea6c84ec3fb28e9634253eb08cc09a9",
+        "kind": "manifest_receiver_declaration",
+        "tool_line": 438,
+        "source": "AndroidManifest.xml",
+        "source_identity": "76cb0756d22fae9b8b24683d550d7391963b9b856d331dd536f74de8bf628674",
+        "source_identity_kind": "caller_supplied_source_identity",
+        "artifact_sha256": "cb199f9d700e39f07372e90b823bfab4cecfd7a3c78b7d3b4e00f6a333d35b0b",
+        "path": "/manifest/application[1]/receiver[2]",
+        "binary_xml_line": 437,
+        "name_raw": "org.fossify.messages.receivers.SmsStatusDeliveredReceiver",
+        "name_normalized": "org.fossify.messages.receivers.SmsStatusDeliveredReceiver",
+        "filters": [],
+        "attributes": {
+          "android:name": {
+            "value": "org.fossify.messages.receivers.SmsStatusDeliveredReceiver",
+            "raw": "\"org.fossify.messages.receivers.SmsStatusDeliveredReceiver\" (Raw: \"org.fossify.messages.receivers.SmsStatusDeliveredReceiver\")",
+            "tool_line": 439
+          }
+        },
+        "application_permission": null,
+        "actions": [],
+        "sms_actions": []
+      },
+      {
+        "evidence_id": "MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134",
+        "kind": "manifest_receiver_declaration",
+        "tool_line": 440,
+        "source": "AndroidManifest.xml",
+        "source_identity": "76cb0756d22fae9b8b24683d550d7391963b9b856d331dd536f74de8bf628674",
+        "source_identity_kind": "caller_supplied_source_identity",
+        "artifact_sha256": "cb199f9d700e39f07372e90b823bfab4cecfd7a3c78b7d3b4e00f6a333d35b0b",
+        "path": "/manifest/application[1]/receiver[3]",
+        "binary_xml_line": 438,
+        "name_raw": "org.fossify.messages.receivers.SmsReceiver",
+        "name_normalized": "org.fossify.messages.receivers.SmsReceiver",
+        "filters": [
+          {
+            "path": "/manifest/application[1]/receiver[3]/intent-filter[1]",
+            "tool_line": 444,
+            "binary_xml_line": 442
+          }
+        ],
+        "attributes": {
+          "android:name": {
+            "value": "org.fossify.messages.receivers.SmsReceiver",
+            "raw": "\"org.fossify.messages.receivers.SmsReceiver\" (Raw: \"org.fossify.messages.receivers.SmsReceiver\")",
+            "tool_line": 441
+          },
+          "android:permission": {
+            "value": "android.permission.BROADCAST_SMS",
+            "raw": "\"android.permission.BROADCAST_SMS\" (Raw: \"android.permission.BROADCAST_SMS\")",
+            "tool_line": 442
+          },
+          "android:exported": {
+            "value": null,
+            "raw": "(type 0x12)0xffffffff",
+            "tool_line": 443
+          }
+        },
+        "application_permission": null,
+        "actions": [
+          {
+            "value": "android.provider.Telephony.SMS_DELIVER",
+            "raw": "\"android.provider.Telephony.SMS_DELIVER\" (Raw: \"android.provider.Telephony.SMS_DELIVER\")",
+            "tool_line": 446,
+            "path": "/manifest/application[1]/receiver[3]/intent-filter[1]/action[1]",
+            "filter_path": "/manifest/application[1]/receiver[3]/intent-filter[1]",
+            "element_tool_line": 445,
+            "binary_xml_line": 443
+          }
+        ],
+        "sms_actions": [
+          {
+            "value": "android.provider.Telephony.SMS_DELIVER",
+            "raw": "\"android.provider.Telephony.SMS_DELIVER\" (Raw: \"android.provider.Telephony.SMS_DELIVER\")",
+            "tool_line": 446,
+            "path": "/manifest/application[1]/receiver[3]/intent-filter[1]/action[1]",
+            "filter_path": "/manifest/application[1]/receiver[3]/intent-filter[1]",
+            "element_tool_line": 445,
+            "binary_xml_line": 443
+          }
+        ]
+      },
+      {
+        "evidence_id": "MR_45c61d6545a5ff9f52d60e32bc786bbe1859135557b7463a2e4c9fbac162bab0",
+        "kind": "manifest_receiver_declaration",
+        "tool_line": 447,
+        "source": "AndroidManifest.xml",
+        "source_identity": "76cb0756d22fae9b8b24683d550d7391963b9b856d331dd536f74de8bf628674",
+        "source_identity_kind": "caller_supplied_source_identity",
+        "artifact_sha256": "cb199f9d700e39f07372e90b823bfab4cecfd7a3c78b7d3b4e00f6a333d35b0b",
+        "path": "/manifest/application[1]/receiver[4]",
+        "binary_xml_line": 446,
+        "name_raw": "com.android.mms.transaction.PushReceiver",
+        "name_normalized": "com.android.mms.transaction.PushReceiver",
+        "filters": [
+          {
+            "path": "/manifest/application[1]/receiver[4]/intent-filter[1]",
+            "tool_line": 451,
+            "binary_xml_line": 450
+          }
+        ],
+        "attributes": {
+          "android:name": {
+            "value": "com.android.mms.transaction.PushReceiver",
+            "raw": "\"com.android.mms.transaction.PushReceiver\" (Raw: \"com.android.mms.transaction.PushReceiver\")",
+            "tool_line": 448
+          },
+          "android:permission": {
+            "value": "android.permission.BROADCAST_WAP_PUSH",
+            "raw": "\"android.permission.BROADCAST_WAP_PUSH\" (Raw: \"android.permission.BROADCAST_WAP_PUSH\")",
+            "tool_line": 449
+          },
+          "android:exported": {
+            "value": null,
+            "raw": "(type 0x12)0xffffffff",
+            "tool_line": 450
+          }
+        },
+        "application_permission": null,
+        "actions": [
+          {
+            "value": "android.provider.Telephony.WAP_PUSH_DELIVER",
+            "raw": "\"android.provider.Telephony.WAP_PUSH_DELIVER\" (Raw: \"android.provider.Telephony.WAP_PUSH_DELIVER\")",
+            "tool_line": 453,
+            "path": "/manifest/application[1]/receiver[4]/intent-filter[1]/action[1]",
+            "filter_path": "/manifest/application[1]/receiver[4]/intent-filter[1]",
+            "element_tool_line": 452,
+            "binary_xml_line": 451
+          }
+        ],
+        "sms_actions": [
+          {
+            "value": "android.provider.Telephony.WAP_PUSH_DELIVER",
+            "raw": "\"android.provider.Telephony.WAP_PUSH_DELIVER\" (Raw: \"android.provider.Telephony.WAP_PUSH_DELIVER\")",
+            "tool_line": 453,
+            "path": "/manifest/application[1]/receiver[4]/intent-filter[1]/action[1]",
+            "filter_path": "/manifest/application[1]/receiver[4]/intent-filter[1]",
+            "element_tool_line": 452,
+            "binary_xml_line": 451
+          }
+        ]
+      },
+      {
+        "evidence_id": "MR_004dfeda06d07410b922f1d75b9533b879628a11129f1989e2bc307226da1f7c",
+        "kind": "manifest_receiver_declaration",
+        "tool_line": 458,
+        "source": "AndroidManifest.xml",
+        "source_identity": "76cb0756d22fae9b8b24683d550d7391963b9b856d331dd536f74de8bf628674",
+        "source_identity_kind": "caller_supplied_source_identity",
+        "artifact_sha256": "cb199f9d700e39f07372e90b823bfab4cecfd7a3c78b7d3b4e00f6a333d35b0b",
+        "path": "/manifest/application[1]/receiver[5]",
+        "binary_xml_line": 457,
+        "name_raw": "org.fossify.messages.receivers.MmsSentReceiver",
+        "name_normalized": "org.fossify.messages.receivers.MmsSentReceiver",
+        "filters": [],
+        "attributes": {
+          "android:name": {
+            "value": "org.fossify.messages.receivers.MmsSentReceiver",
+            "raw": "\"org.fossify.messages.receivers.MmsSentReceiver\" (Raw: \"org.fossify.messages.receivers.MmsSentReceiver\")",
+            "tool_line": 459
+          },
+          "android:exported": {
+            "value": null,
+            "raw": "(type 0x12)0x0",
+            "tool_line": 460
+          },
+          "android:taskAffinity": {
+            "value": "com.klinker.android.messaging.MMS_SENT",
+            "raw": "\"com.klinker.android.messaging.MMS_SENT\" (Raw: \"com.klinker.android.messaging.MMS_SENT\")",
+            "tool_line": 461
+          }
+        },
+        "application_permission": null,
+        "actions": [],
+        "sms_actions": []
+      },
+      {
+        "evidence_id": "MR_e43489b28dda946f690e22a7c1d9f9be3537ef17fc14bd848da036b8d6ae83d7",
+        "kind": "manifest_receiver_declaration",
+        "tool_line": 462,
+        "source": "AndroidManifest.xml",
+        "source_identity": "76cb0756d22fae9b8b24683d550d7391963b9b856d331dd536f74de8bf628674",
+        "source_identity_kind": "caller_supplied_source_identity",
+        "artifact_sha256": "cb199f9d700e39f07372e90b823bfab4cecfd7a3c78b7d3b4e00f6a333d35b0b",
+        "path": "/manifest/application[1]/receiver[6]",
+        "binary_xml_line": 461,
+        "name_raw": "org.fossify.messages.receivers.MmsReceiver",
+        "name_normalized": "org.fossify.messages.receivers.MmsReceiver",
+        "filters": [],
+        "attributes": {
+          "android:name": {
+            "value": "org.fossify.messages.receivers.MmsReceiver",
+            "raw": "\"org.fossify.messages.receivers.MmsReceiver\" (Raw: \"org.fossify.messages.receivers.MmsReceiver\")",
+            "tool_line": 463
+          },
+          "android:exported": {
+            "value": null,
+            "raw": "(type 0x12)0xffffffff",
+            "tool_line": 464
+          },
+          "android:taskAffinity": {
+            "value": "com.klinker.android.messaging.MMS_RECEIVED",
+            "raw": "\"com.klinker.android.messaging.MMS_RECEIVED\" (Raw: \"com.klinker.android.messaging.MMS_RECEIVED\")",
+            "tool_line": 465
+          }
+        },
+        "application_permission": null,
+        "actions": [],
+        "sms_actions": []
+      },
+      {
+        "evidence_id": "MR_e5b4a30ee33cb9c2bd8b48f999077bc6d13ab2acbab3ec0e406fa4753190298b",
+        "kind": "manifest_receiver_declaration",
+        "tool_line": 466,
+        "source": "AndroidManifest.xml",
+        "source_identity": "76cb0756d22fae9b8b24683d550d7391963b9b856d331dd536f74de8bf628674",
+        "source_identity_kind": "caller_supplied_source_identity",
+        "artifact_sha256": "cb199f9d700e39f07372e90b823bfab4cecfd7a3c78b7d3b4e00f6a333d35b0b",
+        "path": "/manifest/application[1]/receiver[7]",
+        "binary_xml_line": 465,
+        "name_raw": "org.fossify.messages.receivers.MarkAsReadReceiver",
+        "name_normalized": "org.fossify.messages.receivers.MarkAsReadReceiver",
+        "filters": [],
+        "attributes": {
+          "android:name": {
+            "value": "org.fossify.messages.receivers.MarkAsReadReceiver",
+            "raw": "\"org.fossify.messages.receivers.MarkAsReadReceiver\" (Raw: \"org.fossify.messages.receivers.MarkAsReadReceiver\")",
+            "tool_line": 467
+          },
+          "android:enabled": {
+            "value": null,
+            "raw": "(type 0x12)0xffffffff",
+            "tool_line": 468
+          },
+          "android:exported": {
+            "value": null,
+            "raw": "(type 0x12)0x0",
+            "tool_line": 469
+          }
+        },
+        "application_permission": null,
+        "actions": [],
+        "sms_actions": []
+      },
+      {
+        "evidence_id": "MR_0a69183ee6ecc50e8f2cb0877f363838ebdb3a2dc6a31a6fb023cb86ed7263e6",
+        "kind": "manifest_receiver_declaration",
+        "tool_line": 470,
+        "source": "AndroidManifest.xml",
+        "source_identity": "76cb0756d22fae9b8b24683d550d7391963b9b856d331dd536f74de8bf628674",
+        "source_identity_kind": "caller_supplied_source_identity",
+        "artifact_sha256": "cb199f9d700e39f07372e90b823bfab4cecfd7a3c78b7d3b4e00f6a333d35b0b",
+        "path": "/manifest/application[1]/receiver[8]",
+        "binary_xml_line": 469,
+        "name_raw": "org.fossify.messages.receivers.DirectReplyReceiver",
+        "name_normalized": "org.fossify.messages.receivers.DirectReplyReceiver",
+        "filters": [],
+        "attributes": {
+          "android:name": {
+            "value": "org.fossify.messages.receivers.DirectReplyReceiver",
+            "raw": "\"org.fossify.messages.receivers.DirectReplyReceiver\" (Raw: \"org.fossify.messages.receivers.DirectReplyReceiver\")",
+            "tool_line": 471
+          },
+          "android:enabled": {
+            "value": null,
+            "raw": "(type 0x12)0xffffffff",
+            "tool_line": 472
+          },
+          "android:exported": {
+            "value": null,
+            "raw": "(type 0x12)0x0",
+            "tool_line": 473
+          }
+        },
+        "application_permission": null,
+        "actions": [],
+        "sms_actions": []
+      },
+      {
+        "evidence_id": "MR_af925ff2df914f76724e81bc6da1979cb75ccc15f89edd4da7694144335a469d",
+        "kind": "manifest_receiver_declaration",
+        "tool_line": 474,
+        "source": "AndroidManifest.xml",
+        "source_identity": "76cb0756d22fae9b8b24683d550d7391963b9b856d331dd536f74de8bf628674",
+        "source_identity_kind": "caller_supplied_source_identity",
+        "artifact_sha256": "cb199f9d700e39f07372e90b823bfab4cecfd7a3c78b7d3b4e00f6a333d35b0b",
+        "path": "/manifest/application[1]/receiver[9]",
+        "binary_xml_line": 473,
+        "name_raw": "org.fossify.messages.receivers.DeleteSmsReceiver",
+        "name_normalized": "org.fossify.messages.receivers.DeleteSmsReceiver",
+        "filters": [],
+        "attributes": {
+          "android:name": {
+            "value": "org.fossify.messages.receivers.DeleteSmsReceiver",
+            "raw": "\"org.fossify.messages.receivers.DeleteSmsReceiver\" (Raw: \"org.fossify.messages.receivers.DeleteSmsReceiver\")",
+            "tool_line": 475
+          },
+          "android:enabled": {
+            "value": null,
+            "raw": "(type 0x12)0xffffffff",
+            "tool_line": 476
+          },
+          "android:exported": {
+            "value": null,
+            "raw": "(type 0x12)0x0",
+            "tool_line": 477
+          }
+        },
+        "application_permission": null,
+        "actions": [],
+        "sms_actions": []
+      },
+      {
+        "evidence_id": "MR_8279731b9d50f902f9eda3fae3a65a75ccaa58aff1afbd953b9400043b8c8491",
+        "kind": "manifest_receiver_declaration",
+        "tool_line": 478,
+        "source": "AndroidManifest.xml",
+        "source_identity": "76cb0756d22fae9b8b24683d550d7391963b9b856d331dd536f74de8bf628674",
+        "source_identity_kind": "caller_supplied_source_identity",
+        "artifact_sha256": "cb199f9d700e39f07372e90b823bfab4cecfd7a3c78b7d3b4e00f6a333d35b0b",
+        "path": "/manifest/application[1]/receiver[10]",
+        "binary_xml_line": 477,
+        "name_raw": "org.fossify.messages.receivers.ScheduledMessageReceiver",
+        "name_normalized": "org.fossify.messages.receivers.ScheduledMessageReceiver",
+        "filters": [],
+        "attributes": {
+          "android:name": {
+            "value": "org.fossify.messages.receivers.ScheduledMessageReceiver",
+            "raw": "\"org.fossify.messages.receivers.ScheduledMessageReceiver\" (Raw: \"org.fossify.messages.receivers.ScheduledMessageReceiver\")",
+            "tool_line": 479
+          },
+          "android:exported": {
+            "value": null,
+            "raw": "(type 0x12)0x0",
+            "tool_line": 480
+          }
+        },
+        "application_permission": null,
+        "actions": [],
+        "sms_actions": []
+      },
+      {
+        "evidence_id": "MR_b366a926e7195d18a6502f820b127eff5d804ed4468ad99e946a2e7fe707c674",
+        "kind": "manifest_receiver_declaration",
+        "tool_line": 481,
+        "source": "AndroidManifest.xml",
+        "source_identity": "76cb0756d22fae9b8b24683d550d7391963b9b856d331dd536f74de8bf628674",
+        "source_identity_kind": "caller_supplied_source_identity",
+        "artifact_sha256": "cb199f9d700e39f07372e90b823bfab4cecfd7a3c78b7d3b4e00f6a333d35b0b",
+        "path": "/manifest/application[1]/receiver[11]",
+        "binary_xml_line": 480,
+        "name_raw": "org.fossify.messages.receivers.RescheduleAlarmsReceiver",
+        "name_normalized": "org.fossify.messages.receivers.RescheduleAlarmsReceiver",
+        "filters": [
+          {
+            "path": "/manifest/application[1]/receiver[11]/intent-filter[1]",
+            "tool_line": 485,
+            "binary_xml_line": 484
+          }
+        ],
+        "attributes": {
+          "android:name": {
+            "value": "org.fossify.messages.receivers.RescheduleAlarmsReceiver",
+            "raw": "\"org.fossify.messages.receivers.RescheduleAlarmsReceiver\" (Raw: \"org.fossify.messages.receivers.RescheduleAlarmsReceiver\")",
+            "tool_line": 482
+          },
+          "android:enabled": {
+            "value": null,
+            "raw": "(type 0x12)0xffffffff",
+            "tool_line": 483
+          },
+          "android:exported": {
+            "value": null,
+            "raw": "(type 0x12)0x0",
+            "tool_line": 484
+          }
+        },
+        "application_permission": null,
+        "actions": [
+          {
+            "value": "android.intent.action.BOOT_COMPLETED",
+            "raw": "\"android.intent.action.BOOT_COMPLETED\" (Raw: \"android.intent.action.BOOT_COMPLETED\")",
+            "tool_line": 487,
+            "path": "/manifest/application[1]/receiver[11]/intent-filter[1]/action[1]",
+            "filter_path": "/manifest/application[1]/receiver[11]/intent-filter[1]",
+            "element_tool_line": 486,
+            "binary_xml_line": 485
+          },
+          {
+            "value": "android.intent.action.MY_PACKAGE_REPLACED",
+            "raw": "\"android.intent.action.MY_PACKAGE_REPLACED\" (Raw: \"android.intent.action.MY_PACKAGE_REPLACED\")",
+            "tool_line": 489,
+            "path": "/manifest/application[1]/receiver[11]/intent-filter[1]/action[2]",
+            "filter_path": "/manifest/application[1]/receiver[11]/intent-filter[1]",
+            "element_tool_line": 488,
+            "binary_xml_line": 486
+          },
+          {
+            "value": "android.intent.action.TIME_SET",
+            "raw": "\"android.intent.action.TIME_SET\" (Raw: \"android.intent.action.TIME_SET\")",
+            "tool_line": 491,
+            "path": "/manifest/application[1]/receiver[11]/intent-filter[1]/action[3]",
+            "filter_path": "/manifest/application[1]/receiver[11]/intent-filter[1]",
+            "element_tool_line": 490,
+            "binary_xml_line": 487
+          },
+          {
+            "value": "android.intent.action.TIMEZONE_CHANGED",
+            "raw": "\"android.intent.action.TIMEZONE_CHANGED\" (Raw: \"android.intent.action.TIMEZONE_CHANGED\")",
+            "tool_line": 493,
+            "path": "/manifest/application[1]/receiver[11]/intent-filter[1]/action[4]",
+            "filter_path": "/manifest/application[1]/receiver[11]/intent-filter[1]",
+            "element_tool_line": 492,
+            "binary_xml_line": 488
+          }
+        ],
+        "sms_actions": []
+      },
+      {
+        "evidence_id": "MR_0fb6faf653fd14b7dedb1317e75249312f9a9fe3e25235a6ac5d4e4606b53f3a",
+        "kind": "manifest_receiver_declaration",
+        "tool_line": 543,
+        "source": "AndroidManifest.xml",
+        "source_identity": "76cb0756d22fae9b8b24683d550d7391963b9b856d331dd536f74de8bf628674",
+        "source_identity_kind": "caller_supplied_source_identity",
+        "artifact_sha256": "cb199f9d700e39f07372e90b823bfab4cecfd7a3c78b7d3b4e00f6a333d35b0b",
+        "path": "/manifest/application[1]/receiver[12]",
+        "binary_xml_line": 545,
+        "name_raw": "org.fossify.commons.receivers.FossifyBroadcastReceiver",
+        "name_normalized": "org.fossify.commons.receivers.FossifyBroadcastReceiver",
+        "filters": [
+          {
+            "path": "/manifest/application[1]/receiver[12]/intent-filter[1]",
+            "tool_line": 546,
+            "binary_xml_line": 548
+          }
+        ],
+        "attributes": {
+          "android:name": {
+            "value": "org.fossify.commons.receivers.FossifyBroadcastReceiver",
+            "raw": "\"org.fossify.commons.receivers.FossifyBroadcastReceiver\" (Raw: \"org.fossify.commons.receivers.FossifyBroadcastReceiver\")",
+            "tool_line": 544
+          },
+          "android:exported": {
+            "value": null,
+            "raw": "(type 0x12)0xffffffff",
+            "tool_line": 545
+          }
+        },
+        "application_permission": null,
+        "actions": [
+          {
+            "value": "org.fossify.android.GLOBAL_CONFIG_UPDATED",
+            "raw": "\"org.fossify.android.GLOBAL_CONFIG_UPDATED\" (Raw: \"org.fossify.android.GLOBAL_CONFIG_UPDATED\")",
+            "tool_line": 548,
+            "path": "/manifest/application[1]/receiver[12]/intent-filter[1]/action[1]",
+            "filter_path": "/manifest/application[1]/receiver[12]/intent-filter[1]",
+            "element_tool_line": 547,
+            "binary_xml_line": 549
+          }
+        ],
+        "sms_actions": []
+      },
+      {
+        "evidence_id": "MR_b7eba0d5251f342ccc8dc3c0af7544a86d1a26a6097568c09cdadb1d56bbba8a",
+        "kind": "manifest_receiver_declaration",
+        "tool_line": 553,
+        "source": "AndroidManifest.xml",
+        "source_identity": "76cb0756d22fae9b8b24683d550d7391963b9b856d331dd536f74de8bf628674",
+        "source_identity_kind": "caller_supplied_source_identity",
+        "artifact_sha256": "cb199f9d700e39f07372e90b823bfab4cecfd7a3c78b7d3b4e00f6a333d35b0b",
+        "path": "/manifest/application[1]/receiver[13]",
+        "binary_xml_line": 558,
+        "name_raw": "androidx.profileinstaller.ProfileInstallReceiver",
+        "name_normalized": "androidx.profileinstaller.ProfileInstallReceiver",
+        "filters": [
+          {
+            "path": "/manifest/application[1]/receiver[13]/intent-filter[1]",
+            "tool_line": 559,
+            "binary_xml_line": 564
+          },
+          {
+            "path": "/manifest/application[1]/receiver[13]/intent-filter[2]",
+            "tool_line": 562,
+            "binary_xml_line": 567
+          },
+          {
+            "path": "/manifest/application[1]/receiver[13]/intent-filter[3]",
+            "tool_line": 565,
+            "binary_xml_line": 570
+          },
+          {
+            "path": "/manifest/application[1]/receiver[13]/intent-filter[4]",
+            "tool_line": 568,
+            "binary_xml_line": 573
+          }
+        ],
+        "attributes": {
+          "android:name": {
+            "value": "androidx.profileinstaller.ProfileInstallReceiver",
+            "raw": "\"androidx.profileinstaller.ProfileInstallReceiver\" (Raw: \"androidx.profileinstaller.ProfileInstallReceiver\")",
+            "tool_line": 554
+          },
+          "android:permission": {
+            "value": "android.permission.DUMP",
+            "raw": "\"android.permission.DUMP\" (Raw: \"android.permission.DUMP\")",
+            "tool_line": 555
+          },
+          "android:enabled": {
+            "value": null,
+            "raw": "(type 0x12)0xffffffff",
+            "tool_line": 556
+          },
+          "android:exported": {
+            "value": null,
+            "raw": "(type 0x12)0xffffffff",
+            "tool_line": 557
+          },
+          "android:directBootAware": {
+            "value": null,
+            "raw": "(type 0x12)0x0",
+            "tool_line": 558
+          }
+        },
+        "application_permission": null,
+        "actions": [
+          {
+            "value": "androidx.profileinstaller.action.INSTALL_PROFILE",
+            "raw": "\"androidx.profileinstaller.action.INSTALL_PROFILE\" (Raw: \"androidx.profileinstaller.action.INSTALL_PROFILE\")",
+            "tool_line": 561,
+            "path": "/manifest/application[1]/receiver[13]/intent-filter[1]/action[1]",
+            "filter_path": "/manifest/application[1]/receiver[13]/intent-filter[1]",
+            "element_tool_line": 560,
+            "binary_xml_line": 565
+          },
+          {
+            "value": "androidx.profileinstaller.action.SKIP_FILE",
+            "raw": "\"androidx.profileinstaller.action.SKIP_FILE\" (Raw: \"androidx.profileinstaller.action.SKIP_FILE\")",
+            "tool_line": 564,
+            "path": "/manifest/application[1]/receiver[13]/intent-filter[2]/action[1]",
+            "filter_path": "/manifest/application[1]/receiver[13]/intent-filter[2]",
+            "element_tool_line": 563,
+            "binary_xml_line": 568
+          },
+          {
+            "value": "androidx.profileinstaller.action.SAVE_PROFILE",
+            "raw": "\"androidx.profileinstaller.action.SAVE_PROFILE\" (Raw: \"androidx.profileinstaller.action.SAVE_PROFILE\")",
+            "tool_line": 567,
+            "path": "/manifest/application[1]/receiver[13]/intent-filter[3]/action[1]",
+            "filter_path": "/manifest/application[1]/receiver[13]/intent-filter[3]",
+            "element_tool_line": 566,
+            "binary_xml_line": 571
+          },
+          {
+            "value": "androidx.profileinstaller.action.BENCHMARK_OPERATION",
+            "raw": "\"androidx.profileinstaller.action.BENCHMARK_OPERATION\" (Raw: \"androidx.profileinstaller.action.BENCHMARK_OPERATION\")",
+            "tool_line": 570,
+            "path": "/manifest/application[1]/receiver[13]/intent-filter[4]/action[1]",
+            "filter_path": "/manifest/application[1]/receiver[13]/intent-filter[4]",
+            "element_tool_line": 569,
+            "binary_xml_line": 574
+          }
+        ],
+        "sms_actions": []
+      }
+    ],
+    "scan_status": {
+      "manifest": "COMPLETE",
+      "dex": "NOT_SCANNED"
+    }
+  },
+  "selected_record": {
+    "evidence_id": "MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134",
+    "kind": "manifest_receiver_declaration",
+    "tool_line": 440,
+    "source": "AndroidManifest.xml",
+    "source_identity": "76cb0756d22fae9b8b24683d550d7391963b9b856d331dd536f74de8bf628674",
+    "source_identity_kind": "caller_supplied_source_identity",
+    "artifact_sha256": "cb199f9d700e39f07372e90b823bfab4cecfd7a3c78b7d3b4e00f6a333d35b0b",
+    "path": "/manifest/application[1]/receiver[3]",
+    "binary_xml_line": 438,
+    "name_raw": "org.fossify.messages.receivers.SmsReceiver",
+    "name_normalized": "org.fossify.messages.receivers.SmsReceiver",
+    "filters": [
+      {
+        "path": "/manifest/application[1]/receiver[3]/intent-filter[1]",
+        "tool_line": 444,
+        "binary_xml_line": 442
+      }
+    ],
+    "attributes": {
+      "android:name": {
+        "value": "org.fossify.messages.receivers.SmsReceiver",
+        "raw": "\"org.fossify.messages.receivers.SmsReceiver\" (Raw: \"org.fossify.messages.receivers.SmsReceiver\")",
+        "tool_line": 441
+      },
+      "android:permission": {
+        "value": "android.permission.BROADCAST_SMS",
+        "raw": "\"android.permission.BROADCAST_SMS\" (Raw: \"android.permission.BROADCAST_SMS\")",
+        "tool_line": 442
+      },
+      "android:exported": {
+        "value": null,
+        "raw": "(type 0x12)0xffffffff",
+        "tool_line": 443
+      }
+    },
+    "application_permission": null,
+    "actions": [
+      {
+        "value": "android.provider.Telephony.SMS_DELIVER",
+        "raw": "\"android.provider.Telephony.SMS_DELIVER\" (Raw: \"android.provider.Telephony.SMS_DELIVER\")",
+        "tool_line": 446,
+        "path": "/manifest/application[1]/receiver[3]/intent-filter[1]/action[1]",
+        "filter_path": "/manifest/application[1]/receiver[3]/intent-filter[1]",
+        "element_tool_line": 445,
+        "binary_xml_line": 443
+      }
+    ],
+    "sms_actions": [
+      {
+        "value": "android.provider.Telephony.SMS_DELIVER",
+        "raw": "\"android.provider.Telephony.SMS_DELIVER\" (Raw: \"android.provider.Telephony.SMS_DELIVER\")",
+        "tool_line": 446,
+        "path": "/manifest/application[1]/receiver[3]/intent-filter[1]/action[1]",
+        "filter_path": "/manifest/application[1]/receiver[3]/intent-filter[1]",
+        "element_tool_line": 445,
+        "binary_xml_line": 443
+      }
+    ]
+  },
+  "claims": {
+    "correct": {
+      "predicate": "receiver_declared",
+      "decision": "asserted",
+      "target": "org.fossify.messages.receivers.SmsReceiver",
+      "evidence_ids": [
+        "MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134"
+      ],
+      "references": {
+        "MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134": {
+          "evidence_id": "MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134",
+          "kind": "manifest_receiver_declaration",
+          "tool_line": 440,
+          "source": "AndroidManifest.xml",
+          "source_identity": "76cb0756d22fae9b8b24683d550d7391963b9b856d331dd536f74de8bf628674",
+          "source_identity_kind": "caller_supplied_source_identity",
+          "artifact_sha256": "cb199f9d700e39f07372e90b823bfab4cecfd7a3c78b7d3b4e00f6a333d35b0b",
+          "path": "/manifest/application[1]/receiver[3]",
+          "binary_xml_line": 438,
+          "name_raw": "org.fossify.messages.receivers.SmsReceiver",
+          "name_normalized": "org.fossify.messages.receivers.SmsReceiver",
+          "filters": [
+            {
+              "path": "/manifest/application[1]/receiver[3]/intent-filter[1]",
+              "tool_line": 444,
+              "binary_xml_line": 442
+            }
+          ],
+          "attributes": {
+            "android:name": {
+              "value": "org.fossify.messages.receivers.SmsReceiver",
+              "raw": "\"org.fossify.messages.receivers.SmsReceiver\" (Raw: \"org.fossify.messages.receivers.SmsReceiver\")",
+              "tool_line": 441
+            },
+            "android:permission": {
+              "value": "android.permission.BROADCAST_SMS",
+              "raw": "\"android.permission.BROADCAST_SMS\" (Raw: \"android.permission.BROADCAST_SMS\")",
+              "tool_line": 442
+            },
+            "android:exported": {
+              "value": null,
+              "raw": "(type 0x12)0xffffffff",
+              "tool_line": 443
+            }
+          },
+          "application_permission": null,
+          "actions": [
+            {
+              "value": "android.provider.Telephony.SMS_DELIVER",
+              "raw": "\"android.provider.Telephony.SMS_DELIVER\" (Raw: \"android.provider.Telephony.SMS_DELIVER\")",
+              "tool_line": 446,
+              "path": "/manifest/application[1]/receiver[3]/intent-filter[1]/action[1]",
+              "filter_path": "/manifest/application[1]/receiver[3]/intent-filter[1]",
+              "element_tool_line": 445,
+              "binary_xml_line": 443
+            }
+          ],
+          "sms_actions": [
+            {
+              "value": "android.provider.Telephony.SMS_DELIVER",
+              "raw": "\"android.provider.Telephony.SMS_DELIVER\" (Raw: \"android.provider.Telephony.SMS_DELIVER\")",
+              "tool_line": 446,
+              "path": "/manifest/application[1]/receiver[3]/intent-filter[1]/action[1]",
+              "filter_path": "/manifest/application[1]/receiver[3]/intent-filter[1]",
+              "element_tool_line": 445,
+              "binary_xml_line": 443
+            }
+          ]
+        }
+      }
+    },
+    "wrong_action": {
+      "predicate": "receiver_declared",
+      "decision": "asserted",
+      "target": "org.fossify.messages.receivers.SmsReceiver",
+      "evidence_ids": [
+        "MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134"
+      ],
+      "references": {
+        "MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134": {
+          "evidence_id": "MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134",
+          "kind": "manifest_receiver_declaration",
+          "tool_line": 440,
+          "source": "AndroidManifest.xml",
+          "source_identity": "76cb0756d22fae9b8b24683d550d7391963b9b856d331dd536f74de8bf628674",
+          "source_identity_kind": "caller_supplied_source_identity",
+          "artifact_sha256": "cb199f9d700e39f07372e90b823bfab4cecfd7a3c78b7d3b4e00f6a333d35b0b",
+          "path": "/manifest/application[1]/receiver[3]",
+          "binary_xml_line": 438,
+          "name_raw": "org.fossify.messages.receivers.SmsReceiver",
+          "name_normalized": "org.fossify.messages.receivers.SmsReceiver",
+          "filters": [
+            {
+              "path": "/manifest/application[1]/receiver[3]/intent-filter[1]",
+              "tool_line": 444,
+              "binary_xml_line": 442
+            }
+          ],
+          "attributes": {
+            "android:name": {
+              "value": "org.fossify.messages.receivers.SmsReceiver",
+              "raw": "\"org.fossify.messages.receivers.SmsReceiver\" (Raw: \"org.fossify.messages.receivers.SmsReceiver\")",
+              "tool_line": 441
+            },
+            "android:permission": {
+              "value": "android.permission.BROADCAST_SMS",
+              "raw": "\"android.permission.BROADCAST_SMS\" (Raw: \"android.permission.BROADCAST_SMS\")",
+              "tool_line": 442
+            },
+            "android:exported": {
+              "value": null,
+              "raw": "(type 0x12)0xffffffff",
+              "tool_line": 443
+            }
+          },
+          "application_permission": null,
+          "actions": [
+            {
+              "value": "org.evidroid.INTENTIONALLY_WRONG_ACTION",
+              "raw": "\"android.provider.Telephony.SMS_DELIVER\" (Raw: \"android.provider.Telephony.SMS_DELIVER\")",
+              "tool_line": 446,
+              "path": "/manifest/application[1]/receiver[3]/intent-filter[1]/action[1]",
+              "filter_path": "/manifest/application[1]/receiver[3]/intent-filter[1]",
+              "element_tool_line": 445,
+              "binary_xml_line": 443
+            }
+          ],
+          "sms_actions": [
+            {
+              "value": "org.evidroid.INTENTIONALLY_WRONG_ACTION",
+              "raw": "\"android.provider.Telephony.SMS_DELIVER\" (Raw: \"android.provider.Telephony.SMS_DELIVER\")",
+              "tool_line": 446,
+              "path": "/manifest/application[1]/receiver[3]/intent-filter[1]/action[1]",
+              "filter_path": "/manifest/application[1]/receiver[3]/intent-filter[1]",
+              "element_tool_line": 445,
+              "binary_xml_line": 443
+            }
+          ]
+        }
+      }
+    }
+  },
+  "verdicts": {
+    "correct": {
+      "version": "sms-guard-1.1",
+      "status": "MATCHED_EXTRACTED_RECORD_ONLY",
+      "reason": "TYPED_FIELDS_MATCH_NOT_RUNTIME_OR_SEMANTIC_PROOF",
+      "semantic_review": "REQUIRED",
+      "source_verification": "NOT_PERFORMED"
+    },
+    "wrong_action": {
+      "version": "sms-guard-1.1",
+      "status": "UNSUPPORTED",
+      "reason": "REFERENCE_DETAIL_MISMATCH",
+      "semantic_review": "REQUIRED",
+      "source_verification": "NOT_PERFORMED",
+      "field": "actions",
+      "evidence_id": "MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134"
+    }
+  },
+  "artifact_sha256": {
+    "aapt.xmltree.txt": "cb199f9d700e39f07372e90b823bfab4cecfd7a3c78b7d3b4e00f6a333d35b0b",
+    "aapt2.xmltree.txt": "ca86b641c5234d631cfe3c43a8e39db983d967b1e4ce73b5d4bf4acfa8429b16"
+  }
+}

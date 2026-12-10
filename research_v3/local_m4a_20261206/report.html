@@ -1,0 +1,218 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>EviDroid M4A</title><style>body{font:18px/1.6 system-ui;background:#111827;color:#e5e7eb;max-width:1100px;margin:30px auto;padding:16px}section{background:#1f2937;padding:22px;margin:20px 0;border-radius:14px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px}h1,h2{color:#99f6e4}summary{cursor:pointer}</style><h1>EviDroid · APK local thật</h1><p>Fossify Messages 1.10.3 — control mã nguồn mở đã dùng. Phân tích Manifest mới, không chạy APK hoặc mô hình.</p><section><h2>1. Đầu vào và phạm vi</h2><p>SHA-256: 76cb0756d22fae9b8b24683d550d7391963b9b856d331dd536f74de8bf628674</p><p>Khớp receipt lưu ngày 03/12. aapt/aapt2 đồng thuận khai báo. DEX chưa quét; không chứng minh runtime, quyền đã cấp hoặc app an toàn.</p></section><section><h2>2. Bằng chứng có vị trí</h2><p>AndroidManifest.xml</p><pre>{
+  &quot;evidence_id&quot;: &quot;MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134&quot;,
+  &quot;kind&quot;: &quot;manifest_receiver_declaration&quot;,
+  &quot;tool_line&quot;: 440,
+  &quot;source&quot;: &quot;AndroidManifest.xml&quot;,
+  &quot;source_identity&quot;: &quot;76cb0756d22fae9b8b24683d550d7391963b9b856d331dd536f74de8bf628674&quot;,
+  &quot;source_identity_kind&quot;: &quot;caller_supplied_source_identity&quot;,
+  &quot;artifact_sha256&quot;: &quot;cb199f9d700e39f07372e90b823bfab4cecfd7a3c78b7d3b4e00f6a333d35b0b&quot;,
+  &quot;path&quot;: &quot;/manifest/application[1]/receiver[3]&quot;,
+  &quot;binary_xml_line&quot;: 438,
+  &quot;name_raw&quot;: &quot;org.fossify.messages.receivers.SmsReceiver&quot;,
+  &quot;name_normalized&quot;: &quot;org.fossify.messages.receivers.SmsReceiver&quot;,
+  &quot;filters&quot;: [
+    {
+      &quot;path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]&quot;,
+      &quot;tool_line&quot;: 444,
+      &quot;binary_xml_line&quot;: 442
+    }
+  ],
+  &quot;attributes&quot;: {
+    &quot;android:name&quot;: {
+      &quot;value&quot;: &quot;org.fossify.messages.receivers.SmsReceiver&quot;,
+      &quot;raw&quot;: &quot;\&quot;org.fossify.messages.receivers.SmsReceiver\&quot; (Raw: \&quot;org.fossify.messages.receivers.SmsReceiver\&quot;)&quot;,
+      &quot;tool_line&quot;: 441
+    },
+    &quot;android:permission&quot;: {
+      &quot;value&quot;: &quot;android.permission.BROADCAST_SMS&quot;,
+      &quot;raw&quot;: &quot;\&quot;android.permission.BROADCAST_SMS\&quot; (Raw: \&quot;android.permission.BROADCAST_SMS\&quot;)&quot;,
+      &quot;tool_line&quot;: 442
+    },
+    &quot;android:exported&quot;: {
+      &quot;value&quot;: null,
+      &quot;raw&quot;: &quot;(type 0x12)0xffffffff&quot;,
+      &quot;tool_line&quot;: 443
+    }
+  },
+  &quot;application_permission&quot;: null,
+  &quot;actions&quot;: [
+    {
+      &quot;value&quot;: &quot;android.provider.Telephony.SMS_DELIVER&quot;,
+      &quot;raw&quot;: &quot;\&quot;android.provider.Telephony.SMS_DELIVER\&quot; (Raw: \&quot;android.provider.Telephony.SMS_DELIVER\&quot;)&quot;,
+      &quot;tool_line&quot;: 446,
+      &quot;path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]/action[1]&quot;,
+      &quot;filter_path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]&quot;,
+      &quot;element_tool_line&quot;: 445,
+      &quot;binary_xml_line&quot;: 443
+    }
+  ],
+  &quot;sms_actions&quot;: [
+    {
+      &quot;value&quot;: &quot;android.provider.Telephony.SMS_DELIVER&quot;,
+      &quot;raw&quot;: &quot;\&quot;android.provider.Telephony.SMS_DELIVER\&quot; (Raw: \&quot;android.provider.Telephony.SMS_DELIVER\&quot;)&quot;,
+      &quot;tool_line&quot;: 446,
+      &quot;path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]/action[1]&quot;,
+      &quot;filter_path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]&quot;,
+      &quot;element_tool_line&quot;: 445,
+      &quot;binary_xml_line&quot;: 443
+    }
+  ]
+}</pre><p>tool_line là dòng dump; binary_xml_line là metadata XML nhị phân, không đảm bảo là dòng nguồn ban đầu.</p></section><section><h2>3A. Trích dẫn đúng</h2><p>MATCHED_EXTRACTED_RECORD_ONLY / TYPED_FIELDS_MATCH_NOT_RUNTIME_OR_SEMANTIC_PROOF</p><details><summary>Claim và verdict nguyên gốc</summary><pre>{
+  &quot;claim&quot;: {
+    &quot;predicate&quot;: &quot;receiver_declared&quot;,
+    &quot;decision&quot;: &quot;asserted&quot;,
+    &quot;target&quot;: &quot;org.fossify.messages.receivers.SmsReceiver&quot;,
+    &quot;evidence_ids&quot;: [
+      &quot;MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134&quot;
+    ],
+    &quot;references&quot;: {
+      &quot;MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134&quot;: {
+        &quot;evidence_id&quot;: &quot;MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134&quot;,
+        &quot;kind&quot;: &quot;manifest_receiver_declaration&quot;,
+        &quot;tool_line&quot;: 440,
+        &quot;source&quot;: &quot;AndroidManifest.xml&quot;,
+        &quot;source_identity&quot;: &quot;76cb0756d22fae9b8b24683d550d7391963b9b856d331dd536f74de8bf628674&quot;,
+        &quot;source_identity_kind&quot;: &quot;caller_supplied_source_identity&quot;,
+        &quot;artifact_sha256&quot;: &quot;cb199f9d700e39f07372e90b823bfab4cecfd7a3c78b7d3b4e00f6a333d35b0b&quot;,
+        &quot;path&quot;: &quot;/manifest/application[1]/receiver[3]&quot;,
+        &quot;binary_xml_line&quot;: 438,
+        &quot;name_raw&quot;: &quot;org.fossify.messages.receivers.SmsReceiver&quot;,
+        &quot;name_normalized&quot;: &quot;org.fossify.messages.receivers.SmsReceiver&quot;,
+        &quot;filters&quot;: [
+          {
+            &quot;path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]&quot;,
+            &quot;tool_line&quot;: 444,
+            &quot;binary_xml_line&quot;: 442
+          }
+        ],
+        &quot;attributes&quot;: {
+          &quot;android:name&quot;: {
+            &quot;value&quot;: &quot;org.fossify.messages.receivers.SmsReceiver&quot;,
+            &quot;raw&quot;: &quot;\&quot;org.fossify.messages.receivers.SmsReceiver\&quot; (Raw: \&quot;org.fossify.messages.receivers.SmsReceiver\&quot;)&quot;,
+            &quot;tool_line&quot;: 441
+          },
+          &quot;android:permission&quot;: {
+            &quot;value&quot;: &quot;android.permission.BROADCAST_SMS&quot;,
+            &quot;raw&quot;: &quot;\&quot;android.permission.BROADCAST_SMS\&quot; (Raw: \&quot;android.permission.BROADCAST_SMS\&quot;)&quot;,
+            &quot;tool_line&quot;: 442
+          },
+          &quot;android:exported&quot;: {
+            &quot;value&quot;: null,
+            &quot;raw&quot;: &quot;(type 0x12)0xffffffff&quot;,
+            &quot;tool_line&quot;: 443
+          }
+        },
+        &quot;application_permission&quot;: null,
+        &quot;actions&quot;: [
+          {
+            &quot;value&quot;: &quot;android.provider.Telephony.SMS_DELIVER&quot;,
+            &quot;raw&quot;: &quot;\&quot;android.provider.Telephony.SMS_DELIVER\&quot; (Raw: \&quot;android.provider.Telephony.SMS_DELIVER\&quot;)&quot;,
+            &quot;tool_line&quot;: 446,
+            &quot;path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]/action[1]&quot;,
+            &quot;filter_path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]&quot;,
+            &quot;element_tool_line&quot;: 445,
+            &quot;binary_xml_line&quot;: 443
+          }
+        ],
+        &quot;sms_actions&quot;: [
+          {
+            &quot;value&quot;: &quot;android.provider.Telephony.SMS_DELIVER&quot;,
+            &quot;raw&quot;: &quot;\&quot;android.provider.Telephony.SMS_DELIVER\&quot; (Raw: \&quot;android.provider.Telephony.SMS_DELIVER\&quot;)&quot;,
+            &quot;tool_line&quot;: 446,
+            &quot;path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]/action[1]&quot;,
+            &quot;filter_path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]&quot;,
+            &quot;element_tool_line&quot;: 445,
+            &quot;binary_xml_line&quot;: 443
+          }
+        ]
+      }
+    }
+  },
+  &quot;verdict&quot;: {
+    &quot;version&quot;: &quot;sms-guard-1.1&quot;,
+    &quot;status&quot;: &quot;MATCHED_EXTRACTED_RECORD_ONLY&quot;,
+    &quot;reason&quot;: &quot;TYPED_FIELDS_MATCH_NOT_RUNTIME_OR_SEMANTIC_PROOF&quot;,
+    &quot;semantic_review&quot;: &quot;REQUIRED&quot;,
+    &quot;source_verification&quot;: &quot;NOT_PERFORMED&quot;
+  }
+}</pre></details></section><section><h2>3B. Giữ ID nhưng đổi action — cố ý sai</h2><p>UNSUPPORTED / REFERENCE_DETAIL_MISMATCH</p><details><summary>Claim và verdict nguyên gốc</summary><pre>{
+  &quot;claim&quot;: {
+    &quot;predicate&quot;: &quot;receiver_declared&quot;,
+    &quot;decision&quot;: &quot;asserted&quot;,
+    &quot;target&quot;: &quot;org.fossify.messages.receivers.SmsReceiver&quot;,
+    &quot;evidence_ids&quot;: [
+      &quot;MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134&quot;
+    ],
+    &quot;references&quot;: {
+      &quot;MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134&quot;: {
+        &quot;evidence_id&quot;: &quot;MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134&quot;,
+        &quot;kind&quot;: &quot;manifest_receiver_declaration&quot;,
+        &quot;tool_line&quot;: 440,
+        &quot;source&quot;: &quot;AndroidManifest.xml&quot;,
+        &quot;source_identity&quot;: &quot;76cb0756d22fae9b8b24683d550d7391963b9b856d331dd536f74de8bf628674&quot;,
+        &quot;source_identity_kind&quot;: &quot;caller_supplied_source_identity&quot;,
+        &quot;artifact_sha256&quot;: &quot;cb199f9d700e39f07372e90b823bfab4cecfd7a3c78b7d3b4e00f6a333d35b0b&quot;,
+        &quot;path&quot;: &quot;/manifest/application[1]/receiver[3]&quot;,
+        &quot;binary_xml_line&quot;: 438,
+        &quot;name_raw&quot;: &quot;org.fossify.messages.receivers.SmsReceiver&quot;,
+        &quot;name_normalized&quot;: &quot;org.fossify.messages.receivers.SmsReceiver&quot;,
+        &quot;filters&quot;: [
+          {
+            &quot;path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]&quot;,
+            &quot;tool_line&quot;: 444,
+            &quot;binary_xml_line&quot;: 442
+          }
+        ],
+        &quot;attributes&quot;: {
+          &quot;android:name&quot;: {
+            &quot;value&quot;: &quot;org.fossify.messages.receivers.SmsReceiver&quot;,
+            &quot;raw&quot;: &quot;\&quot;org.fossify.messages.receivers.SmsReceiver\&quot; (Raw: \&quot;org.fossify.messages.receivers.SmsReceiver\&quot;)&quot;,
+            &quot;tool_line&quot;: 441
+          },
+          &quot;android:permission&quot;: {
+            &quot;value&quot;: &quot;android.permission.BROADCAST_SMS&quot;,
+            &quot;raw&quot;: &quot;\&quot;android.permission.BROADCAST_SMS\&quot; (Raw: \&quot;android.permission.BROADCAST_SMS\&quot;)&quot;,
+            &quot;tool_line&quot;: 442
+          },
+          &quot;android:exported&quot;: {
+            &quot;value&quot;: null,
+            &quot;raw&quot;: &quot;(type 0x12)0xffffffff&quot;,
+            &quot;tool_line&quot;: 443
+          }
+        },
+        &quot;application_permission&quot;: null,
+        &quot;actions&quot;: [
+          {
+            &quot;value&quot;: &quot;org.evidroid.INTENTIONALLY_WRONG_ACTION&quot;,
+            &quot;raw&quot;: &quot;\&quot;android.provider.Telephony.SMS_DELIVER\&quot; (Raw: \&quot;android.provider.Telephony.SMS_DELIVER\&quot;)&quot;,
+            &quot;tool_line&quot;: 446,
+            &quot;path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]/action[1]&quot;,
+            &quot;filter_path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]&quot;,
+            &quot;element_tool_line&quot;: 445,
+            &quot;binary_xml_line&quot;: 443
+          }
+        ],
+        &quot;sms_actions&quot;: [
+          {
+            &quot;value&quot;: &quot;org.evidroid.INTENTIONALLY_WRONG_ACTION&quot;,
+            &quot;raw&quot;: &quot;\&quot;android.provider.Telephony.SMS_DELIVER\&quot; (Raw: \&quot;android.provider.Telephony.SMS_DELIVER\&quot;)&quot;,
+            &quot;tool_line&quot;: 446,
+            &quot;path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]/action[1]&quot;,
+            &quot;filter_path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]&quot;,
+            &quot;element_tool_line&quot;: 445,
+            &quot;binary_xml_line&quot;: 443
+          }
+        ]
+      }
+    }
+  },
+  &quot;verdict&quot;: {
+    &quot;version&quot;: &quot;sms-guard-1.1&quot;,
+    &quot;status&quot;: &quot;UNSUPPORTED&quot;,
+    &quot;reason&quot;: &quot;REFERENCE_DETAIL_MISMATCH&quot;,
+    &quot;semantic_review&quot;: &quot;REQUIRED&quot;,
+    &quot;source_verification&quot;: &quot;NOT_PERFORMED&quot;,
+    &quot;field&quot;: &quot;actions&quot;,
+    &quot;evidence_id&quot;: &quot;MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134&quot;
+  }
+}</pre></details></section><p>Nhận định do luật dựng, không phải model live. Khớp bản ghi không xác minh văn xuôi hay hành vi thực thi. Chỉ candidate bị đổi, APK không bị chỉnh sửa.</p></html>

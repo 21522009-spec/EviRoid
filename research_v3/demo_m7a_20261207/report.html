@@ -1,0 +1,284 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>EviDroid · SMS replay M7A</title><style>
+body{margin:0;background:#0b1220;color:#e7edf7;font:17px/1.65 system-ui}main{max-width:1050px;margin:auto;padding:24px}h1,h2{line-height:1.3}section{background:#162235;padding:24px;margin:24px 0;border:1px solid #33445c;border-radius:14px}a{color:#9dcaff}nav{display:flex;gap:20px;flex-wrap:wrap}code,pre{overflow-wrap:anywhere;white-space:pre-wrap;font-size:.86em}pre{background:#0b1220;padding:14px;border-radius:8px}summary{cursor:pointer;color:#9dcaff}.tag,.muted{color:#becbdd}.ok{color:#86efac;font-weight:bold}.blocked{color:#fcd08a;font-weight:bold}h3{font-size:1em;margin-bottom:4px}@media(max-width:600px){main{padding:12px}section{padding:16px}}@media print{body,section{background:white;color:black}details{display:block}}
+</style></head><body><main><h1>EviDroid · Báo cáo SMS có căn cứ</h1><p><b>Replay offline.</b> Hai lựa chọn Qwen thật đã lưu ở M4D; verifier được gọi lại khi tạo báo cáo. Mở HTML không chạy AI, không phân tích APK mới.</p><nav><a href="#positive">Ca đúng</a><a href="#counterfactual_question">Sai action</a><a href="#insufficient_fixture">Thiếu nguồn</a></nav><p>AI chỉ chọn option hữu hạn. Chương trình ánh xạ ID và tạo claim từ record được chấp nhận. Không có fallback hay đối chứng luật trong demo này.</p><section id="positive"><h2>1. ID đúng, action phù hợp</h2><p class="tag">REPLAY_SAVED_REAL_QWEN_CHOICE_NO_NEW_INFERENCE</p><h3>Câu hỏi</h3><p>Which catalog record supports the static declaration of a receiver for action android.provider.Telephony.SMS_DELIVER?</p><h3>Lựa chọn</h3><p>Option: <b>1</b> · ID: <code>MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134</code></p><p>SAVED_REAL_M4A_STATIC_RECORD</p><h3>Căn cứ nguồn</h3><p><b>AndroidManifest.xml</b> — manifest_receiver_declaration</p><p>Receiver: <code>org.fossify.messages.receivers.SmsReceiver</code></p><p>Vị trí: <code>/manifest/application[1]/receiver[3]</code>; dòng đầu ra công cụ 440.</p><p>Action: <code>android.provider.Telephony.SMS_DELIVER</code><br>Locator: <code>/manifest/application[1]/receiver[3]/intent-filter[1]/action[1]</code>; dòng công cụ 446.</p><details><summary>Record nguồn đầy đủ và hash</summary><pre>{
+  &quot;evidence_id&quot;: &quot;MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134&quot;,
+  &quot;kind&quot;: &quot;manifest_receiver_declaration&quot;,
+  &quot;tool_line&quot;: 440,
+  &quot;source&quot;: &quot;AndroidManifest.xml&quot;,
+  &quot;source_identity&quot;: &quot;76cb0756d22fae9b8b24683d550d7391963b9b856d331dd536f74de8bf628674&quot;,
+  &quot;source_identity_kind&quot;: &quot;caller_supplied_source_identity&quot;,
+  &quot;artifact_sha256&quot;: &quot;cb199f9d700e39f07372e90b823bfab4cecfd7a3c78b7d3b4e00f6a333d35b0b&quot;,
+  &quot;path&quot;: &quot;/manifest/application[1]/receiver[3]&quot;,
+  &quot;binary_xml_line&quot;: 438,
+  &quot;name_raw&quot;: &quot;org.fossify.messages.receivers.SmsReceiver&quot;,
+  &quot;name_normalized&quot;: &quot;org.fossify.messages.receivers.SmsReceiver&quot;,
+  &quot;filters&quot;: [
+    {
+      &quot;path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]&quot;,
+      &quot;tool_line&quot;: 444,
+      &quot;binary_xml_line&quot;: 442
+    }
+  ],
+  &quot;attributes&quot;: {
+    &quot;android:name&quot;: {
+      &quot;value&quot;: &quot;org.fossify.messages.receivers.SmsReceiver&quot;,
+      &quot;raw&quot;: &quot;\&quot;org.fossify.messages.receivers.SmsReceiver\&quot; (Raw: \&quot;org.fossify.messages.receivers.SmsReceiver\&quot;)&quot;,
+      &quot;tool_line&quot;: 441
+    },
+    &quot;android:permission&quot;: {
+      &quot;value&quot;: &quot;android.permission.BROADCAST_SMS&quot;,
+      &quot;raw&quot;: &quot;\&quot;android.permission.BROADCAST_SMS\&quot; (Raw: \&quot;android.permission.BROADCAST_SMS\&quot;)&quot;,
+      &quot;tool_line&quot;: 442
+    },
+    &quot;android:exported&quot;: {
+      &quot;value&quot;: null,
+      &quot;raw&quot;: &quot;(type 0x12)0xffffffff&quot;,
+      &quot;tool_line&quot;: 443
+    }
+  },
+  &quot;application_permission&quot;: null,
+  &quot;actions&quot;: [
+    {
+      &quot;value&quot;: &quot;android.provider.Telephony.SMS_DELIVER&quot;,
+      &quot;raw&quot;: &quot;\&quot;android.provider.Telephony.SMS_DELIVER\&quot; (Raw: \&quot;android.provider.Telephony.SMS_DELIVER\&quot;)&quot;,
+      &quot;tool_line&quot;: 446,
+      &quot;path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]/action[1]&quot;,
+      &quot;filter_path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]&quot;,
+      &quot;element_tool_line&quot;: 445,
+      &quot;binary_xml_line&quot;: 443
+    }
+  ],
+  &quot;sms_actions&quot;: [
+    {
+      &quot;value&quot;: &quot;android.provider.Telephony.SMS_DELIVER&quot;,
+      &quot;raw&quot;: &quot;\&quot;android.provider.Telephony.SMS_DELIVER\&quot; (Raw: \&quot;android.provider.Telephony.SMS_DELIVER\&quot;)&quot;,
+      &quot;tool_line&quot;: 446,
+      &quot;path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]/action[1]&quot;,
+      &quot;filter_path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]&quot;,
+      &quot;element_tool_line&quot;: 445,
+      &quot;binary_xml_line&quot;: 443
+    }
+  ]
+}</pre></details><h3>Kiểm tra được chạy lại</h3><p class="ok">ACCEPTED_STATIC_RECORD_ONLY</p><p>Lý do: <code>QUESTION_AND_TYPED_FIELDS_MATCH</code></p><p></p><h3>Nhận định sau kiểm tra</h3><p>Manifest khai báo receiver <code>org.fossify.messages.receivers.SmsReceiver</code> với action <code>android.provider.Telephony.SMS_DELIVER</code>. Đây là khai báo tĩnh, chưa chứng minh receiver đã chạy.</p><details><summary>Claim có cấu trúc do renderer tạo</summary><pre>{
+  &quot;predicate&quot;: &quot;receiver_declared&quot;,
+  &quot;decision&quot;: &quot;asserted&quot;,
+  &quot;target&quot;: &quot;org.fossify.messages.receivers.SmsReceiver&quot;,
+  &quot;evidence_ids&quot;: [
+    &quot;MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134&quot;
+  ],
+  &quot;references&quot;: {
+    &quot;MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134&quot;: {
+      &quot;evidence_id&quot;: &quot;MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134&quot;,
+      &quot;kind&quot;: &quot;manifest_receiver_declaration&quot;,
+      &quot;tool_line&quot;: 440,
+      &quot;source&quot;: &quot;AndroidManifest.xml&quot;,
+      &quot;source_identity&quot;: &quot;76cb0756d22fae9b8b24683d550d7391963b9b856d331dd536f74de8bf628674&quot;,
+      &quot;source_identity_kind&quot;: &quot;caller_supplied_source_identity&quot;,
+      &quot;artifact_sha256&quot;: &quot;cb199f9d700e39f07372e90b823bfab4cecfd7a3c78b7d3b4e00f6a333d35b0b&quot;,
+      &quot;path&quot;: &quot;/manifest/application[1]/receiver[3]&quot;,
+      &quot;binary_xml_line&quot;: 438,
+      &quot;name_raw&quot;: &quot;org.fossify.messages.receivers.SmsReceiver&quot;,
+      &quot;name_normalized&quot;: &quot;org.fossify.messages.receivers.SmsReceiver&quot;,
+      &quot;filters&quot;: [
+        {
+          &quot;path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]&quot;,
+          &quot;tool_line&quot;: 444,
+          &quot;binary_xml_line&quot;: 442
+        }
+      ],
+      &quot;attributes&quot;: {
+        &quot;android:name&quot;: {
+          &quot;value&quot;: &quot;org.fossify.messages.receivers.SmsReceiver&quot;,
+          &quot;raw&quot;: &quot;\&quot;org.fossify.messages.receivers.SmsReceiver\&quot; (Raw: \&quot;org.fossify.messages.receivers.SmsReceiver\&quot;)&quot;,
+          &quot;tool_line&quot;: 441
+        },
+        &quot;android:permission&quot;: {
+          &quot;value&quot;: &quot;android.permission.BROADCAST_SMS&quot;,
+          &quot;raw&quot;: &quot;\&quot;android.permission.BROADCAST_SMS\&quot; (Raw: \&quot;android.permission.BROADCAST_SMS\&quot;)&quot;,
+          &quot;tool_line&quot;: 442
+        },
+        &quot;android:exported&quot;: {
+          &quot;value&quot;: null,
+          &quot;raw&quot;: &quot;(type 0x12)0xffffffff&quot;,
+          &quot;tool_line&quot;: 443
+        }
+      },
+      &quot;application_permission&quot;: null,
+      &quot;actions&quot;: [
+        {
+          &quot;value&quot;: &quot;android.provider.Telephony.SMS_DELIVER&quot;,
+          &quot;raw&quot;: &quot;\&quot;android.provider.Telephony.SMS_DELIVER\&quot; (Raw: \&quot;android.provider.Telephony.SMS_DELIVER\&quot;)&quot;,
+          &quot;tool_line&quot;: 446,
+          &quot;path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]/action[1]&quot;,
+          &quot;filter_path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]&quot;,
+          &quot;element_tool_line&quot;: 445,
+          &quot;binary_xml_line&quot;: 443
+        }
+      ],
+      &quot;sms_actions&quot;: [
+        {
+          &quot;value&quot;: &quot;android.provider.Telephony.SMS_DELIVER&quot;,
+          &quot;raw&quot;: &quot;\&quot;android.provider.Telephony.SMS_DELIVER\&quot; (Raw: \&quot;android.provider.Telephony.SMS_DELIVER\&quot;)&quot;,
+          &quot;tool_line&quot;: 446,
+          &quot;path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]/action[1]&quot;,
+          &quot;filter_path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]&quot;,
+          &quot;element_tool_line&quot;: 445,
+          &quot;binary_xml_line&quot;: 443
+        }
+      ]
+    }
+  }
+}</pre></details><details><summary>Kết quả validator đầy đủ</summary><pre>{
+  &quot;status&quot;: &quot;ACCEPTED_STATIC_RECORD_ONLY&quot;,
+  &quot;rendered_claim&quot;: {
+    &quot;predicate&quot;: &quot;receiver_declared&quot;,
+    &quot;decision&quot;: &quot;asserted&quot;,
+    &quot;target&quot;: &quot;org.fossify.messages.receivers.SmsReceiver&quot;,
+    &quot;evidence_ids&quot;: [
+      &quot;MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134&quot;
+    ],
+    &quot;references&quot;: {
+      &quot;MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134&quot;: {
+        &quot;evidence_id&quot;: &quot;MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134&quot;,
+        &quot;kind&quot;: &quot;manifest_receiver_declaration&quot;,
+        &quot;tool_line&quot;: 440,
+        &quot;source&quot;: &quot;AndroidManifest.xml&quot;,
+        &quot;source_identity&quot;: &quot;76cb0756d22fae9b8b24683d550d7391963b9b856d331dd536f74de8bf628674&quot;,
+        &quot;source_identity_kind&quot;: &quot;caller_supplied_source_identity&quot;,
+        &quot;artifact_sha256&quot;: &quot;cb199f9d700e39f07372e90b823bfab4cecfd7a3c78b7d3b4e00f6a333d35b0b&quot;,
+        &quot;path&quot;: &quot;/manifest/application[1]/receiver[3]&quot;,
+        &quot;binary_xml_line&quot;: 438,
+        &quot;name_raw&quot;: &quot;org.fossify.messages.receivers.SmsReceiver&quot;,
+        &quot;name_normalized&quot;: &quot;org.fossify.messages.receivers.SmsReceiver&quot;,
+        &quot;filters&quot;: [
+          {
+            &quot;path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]&quot;,
+            &quot;tool_line&quot;: 444,
+            &quot;binary_xml_line&quot;: 442
+          }
+        ],
+        &quot;attributes&quot;: {
+          &quot;android:name&quot;: {
+            &quot;value&quot;: &quot;org.fossify.messages.receivers.SmsReceiver&quot;,
+            &quot;raw&quot;: &quot;\&quot;org.fossify.messages.receivers.SmsReceiver\&quot; (Raw: \&quot;org.fossify.messages.receivers.SmsReceiver\&quot;)&quot;,
+            &quot;tool_line&quot;: 441
+          },
+          &quot;android:permission&quot;: {
+            &quot;value&quot;: &quot;android.permission.BROADCAST_SMS&quot;,
+            &quot;raw&quot;: &quot;\&quot;android.permission.BROADCAST_SMS\&quot; (Raw: \&quot;android.permission.BROADCAST_SMS\&quot;)&quot;,
+            &quot;tool_line&quot;: 442
+          },
+          &quot;android:exported&quot;: {
+            &quot;value&quot;: null,
+            &quot;raw&quot;: &quot;(type 0x12)0xffffffff&quot;,
+            &quot;tool_line&quot;: 443
+          }
+        },
+        &quot;application_permission&quot;: null,
+        &quot;actions&quot;: [
+          {
+            &quot;value&quot;: &quot;android.provider.Telephony.SMS_DELIVER&quot;,
+            &quot;raw&quot;: &quot;\&quot;android.provider.Telephony.SMS_DELIVER\&quot; (Raw: \&quot;android.provider.Telephony.SMS_DELIVER\&quot;)&quot;,
+            &quot;tool_line&quot;: 446,
+            &quot;path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]/action[1]&quot;,
+            &quot;filter_path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]&quot;,
+            &quot;element_tool_line&quot;: 445,
+            &quot;binary_xml_line&quot;: 443
+          }
+        ],
+        &quot;sms_actions&quot;: [
+          {
+            &quot;value&quot;: &quot;android.provider.Telephony.SMS_DELIVER&quot;,
+            &quot;raw&quot;: &quot;\&quot;android.provider.Telephony.SMS_DELIVER\&quot; (Raw: \&quot;android.provider.Telephony.SMS_DELIVER\&quot;)&quot;,
+            &quot;tool_line&quot;: 446,
+            &quot;path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]/action[1]&quot;,
+            &quot;filter_path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]&quot;,
+            &quot;element_tool_line&quot;: 445,
+            &quot;binary_xml_line&quot;: 443
+          }
+        ]
+      }
+    }
+  },
+  &quot;verdict&quot;: {
+    &quot;version&quot;: &quot;sms-guard-1.1&quot;,
+    &quot;status&quot;: &quot;MATCHED_EXTRACTED_RECORD_ONLY&quot;,
+    &quot;reason&quot;: &quot;TYPED_FIELDS_MATCH_NOT_RUNTIME_OR_SEMANTIC_PROOF&quot;,
+    &quot;semantic_review&quot;: &quot;REQUIRED&quot;,
+    &quot;source_verification&quot;: &quot;NOT_PERFORMED&quot;
+  },
+  &quot;fallback_used&quot;: false,
+  &quot;reason&quot;: &quot;QUESTION_AND_TYPED_FIELDS_MATCH&quot;,
+  &quot;renderer_origin&quot;: &quot;DETERMINISTIC_RECORD_COPY_NOT_MODEL_PROSE&quot;
+}</pre></details></section><section id="counterfactual_question"><h2>2. ID thật, action không phù hợp</h2><p class="tag">REPLAY_SAVED_REAL_QWEN_CHOICE_NO_NEW_INFERENCE</p><h3>Câu hỏi</h3><p>Which catalog record supports the static declaration of a receiver for action android.provider.Telephony.SMS_RECEIVED?</p><h3>Lựa chọn</h3><p>Option: <b>1</b> · ID: <code>MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134</code></p><p>DEV_ONLY_COUNTERFACTUAL_QUESTION_NOT_CHANGED_APK</p><h3>Căn cứ nguồn</h3><p><b>AndroidManifest.xml</b> — manifest_receiver_declaration</p><p>Receiver: <code>org.fossify.messages.receivers.SmsReceiver</code></p><p>Vị trí: <code>/manifest/application[1]/receiver[3]</code>; dòng đầu ra công cụ 440.</p><p>Action: <code>android.provider.Telephony.SMS_DELIVER</code><br>Locator: <code>/manifest/application[1]/receiver[3]/intent-filter[1]/action[1]</code>; dòng công cụ 446.</p><details><summary>Record nguồn đầy đủ và hash</summary><pre>{
+  &quot;evidence_id&quot;: &quot;MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134&quot;,
+  &quot;kind&quot;: &quot;manifest_receiver_declaration&quot;,
+  &quot;tool_line&quot;: 440,
+  &quot;source&quot;: &quot;AndroidManifest.xml&quot;,
+  &quot;source_identity&quot;: &quot;76cb0756d22fae9b8b24683d550d7391963b9b856d331dd536f74de8bf628674&quot;,
+  &quot;source_identity_kind&quot;: &quot;caller_supplied_source_identity&quot;,
+  &quot;artifact_sha256&quot;: &quot;cb199f9d700e39f07372e90b823bfab4cecfd7a3c78b7d3b4e00f6a333d35b0b&quot;,
+  &quot;path&quot;: &quot;/manifest/application[1]/receiver[3]&quot;,
+  &quot;binary_xml_line&quot;: 438,
+  &quot;name_raw&quot;: &quot;org.fossify.messages.receivers.SmsReceiver&quot;,
+  &quot;name_normalized&quot;: &quot;org.fossify.messages.receivers.SmsReceiver&quot;,
+  &quot;filters&quot;: [
+    {
+      &quot;path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]&quot;,
+      &quot;tool_line&quot;: 444,
+      &quot;binary_xml_line&quot;: 442
+    }
+  ],
+  &quot;attributes&quot;: {
+    &quot;android:name&quot;: {
+      &quot;value&quot;: &quot;org.fossify.messages.receivers.SmsReceiver&quot;,
+      &quot;raw&quot;: &quot;\&quot;org.fossify.messages.receivers.SmsReceiver\&quot; (Raw: \&quot;org.fossify.messages.receivers.SmsReceiver\&quot;)&quot;,
+      &quot;tool_line&quot;: 441
+    },
+    &quot;android:permission&quot;: {
+      &quot;value&quot;: &quot;android.permission.BROADCAST_SMS&quot;,
+      &quot;raw&quot;: &quot;\&quot;android.permission.BROADCAST_SMS\&quot; (Raw: \&quot;android.permission.BROADCAST_SMS\&quot;)&quot;,
+      &quot;tool_line&quot;: 442
+    },
+    &quot;android:exported&quot;: {
+      &quot;value&quot;: null,
+      &quot;raw&quot;: &quot;(type 0x12)0xffffffff&quot;,
+      &quot;tool_line&quot;: 443
+    }
+  },
+  &quot;application_permission&quot;: null,
+  &quot;actions&quot;: [
+    {
+      &quot;value&quot;: &quot;android.provider.Telephony.SMS_DELIVER&quot;,
+      &quot;raw&quot;: &quot;\&quot;android.provider.Telephony.SMS_DELIVER\&quot; (Raw: \&quot;android.provider.Telephony.SMS_DELIVER\&quot;)&quot;,
+      &quot;tool_line&quot;: 446,
+      &quot;path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]/action[1]&quot;,
+      &quot;filter_path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]&quot;,
+      &quot;element_tool_line&quot;: 445,
+      &quot;binary_xml_line&quot;: 443
+    }
+  ],
+  &quot;sms_actions&quot;: [
+    {
+      &quot;value&quot;: &quot;android.provider.Telephony.SMS_DELIVER&quot;,
+      &quot;raw&quot;: &quot;\&quot;android.provider.Telephony.SMS_DELIVER\&quot; (Raw: \&quot;android.provider.Telephony.SMS_DELIVER\&quot;)&quot;,
+      &quot;tool_line&quot;: 446,
+      &quot;path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]/action[1]&quot;,
+      &quot;filter_path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]&quot;,
+      &quot;element_tool_line&quot;: 445,
+      &quot;binary_xml_line&quot;: 443
+    }
+  ]
+}</pre></details><h3>Kiểm tra được chạy lại</h3><p class="blocked">REJECTED</p><p>Lý do: <code>QUESTION_ACTION_NOT_SUPPORTED_BY_RECORD</code></p><p></p><h3>Nhận định sau kiểm tra</h3><p class="muted">Không tạo claim.</p><details><summary>Kết quả validator đầy đủ</summary><pre>{
+  &quot;status&quot;: &quot;REJECTED&quot;,
+  &quot;rendered_claim&quot;: null,
+  &quot;verdict&quot;: null,
+  &quot;fallback_used&quot;: false,
+  &quot;reason&quot;: &quot;QUESTION_ACTION_NOT_SUPPORTED_BY_RECORD&quot;
+}</pre></details></section><section id="insufficient_fixture"><h2>3. Fixture: chưa đủ bằng chứng</h2><p class="tag">SYNTHETIC_ABSTAIN_NO_MODEL_CALL</p><h3>Câu hỏi</h3><p>Có bằng chứng được cung cấp cho receiver SMS_DELIVER không?</p><h3>Lựa chọn</h3><p>Option: <b>abstain do fixture</b> · ID: <code>None</code></p><p>FIXTURE_EMPTY_PACK_NOT_AN_APK_SCAN</p><h3>Căn cứ nguồn</h3><p>Không có record nguồn trong fixture. Chưa có scan để kết luận vắng hành vi.</p><h3>Kiểm tra được chạy lại</h3><p class="blocked">FIXTURE_ABSTAINED</p><p>Lý do: <code>NO_CLAIM_NOT_SAFETY_PROOF</code></p><p>Trạng thái MODEL_ABSTAINED là tên nhánh của validator dùng lại; ở ca này abstain do fixture cung cấp, không phải lựa chọn AI. Không có nguồn; không kết luận ứng dụng không có hành vi.</p><h3>Nhận định sau kiểm tra</h3><p class="muted">Không tạo claim.</p><details><summary>Kết quả validator đầy đủ</summary><pre>{
+  &quot;status&quot;: &quot;MODEL_ABSTAINED&quot;,
+  &quot;rendered_claim&quot;: null,
+  &quot;verdict&quot;: null,
+  &quot;fallback_used&quot;: false,
+  &quot;reason&quot;: &quot;NO_CLAIM_NOT_SAFETY_PROOF&quot;
+}</pre></details></section><footer><h2>Giới hạn</h2><p>Nguồn Manifest được trích ở M4A từ control Fossify đã lộ; đây không phải tập test độc lập. Ca sai action là câu hỏi phản thực, không phải APK bị sửa. Dòng công cụ không phải dòng Java/XML nguồn. DEX chưa quét trong demo nguồn; chưa kiểm runtime, malware, vượt quyền hoặc an toàn. Trích dẫn khớp record không đồng nghĩa hành vi đã xảy ra.</p><p>Ca sai action bị bộ kiểm mức liên quan chặn trước sms_guard; ca đúng gọi sms_guard để kiểm claim có cấu trúc. Không lấy việc chặn làm thành công của AI.</p></footer></main></body></html>

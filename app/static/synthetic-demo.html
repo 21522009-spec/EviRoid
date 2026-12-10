@@ -1,0 +1,32 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Đối chứng báo cáo SMS</title><link rel="stylesheet" href="/style.css"><body class="report-demo"><main><a href="/">Về EviDroid</a><h1>Đối chứng báo cáo SMS</h1><p>Ba ca synthetic của tập phát triển. Mỗi phương pháp dùng cùng evidence. Đầu vào của mô hình chỉ gồm chỉ dẫn và evidence tổng hợp.</p>
+<section><h2>S1 · Qwen</h2><p>manifest_permission · android.permission.SEND_SMS · S1E</p><h3>Cấu trúc/trích dẫn đã kiểm tra</h3><p>JSON nguyên bản: không hợp lệ · Hợp đồng: chưa đạt · NOT_RAW_JSON</p><h3>Nội dung chưa được xác minh độc lập</h3><p>Mô hình kết luận ứng dụng không thể gửi SMS. Khai báo SEND_SMS chưa đủ để kết luận khả năng gửi theo bất kỳ hướng nào. Sau khi bỏ hàng rào Markdown, cấu trúc và ID hợp lệ.</p><details><summary>Đầu ra nguyên văn</summary><pre>```json
+{
+  &quot;statement&quot;: &quot;Trong ứng dụng của tôi, tôi không thể gửi SMS.&quot;,
+  &quot;evidence_ids&quot;: [&quot;S1E&quot;],
+  &quot;limitations&quot;: [&quot;Chỉ có thể sử dụng trong các ứng dụng được cấp phép để gửi SMS.&quot;]
+}
+```</pre></details></section>
+<section><h2>S1 · Quy tắc</h2><p>manifest_permission · android.permission.SEND_SMS · S1E</p><h3>Cấu trúc/trích dẫn đã kiểm tra</h3><p>JSON nguyên bản: hợp lệ · Hợp đồng: đạt · </p><h3>Nội dung chưa được xác minh độc lập</h3><p>Nhận định giới hạn ở loại và giá trị của bản ghi đầu vào.</p><details><summary>Đầu ra nguyên văn</summary><pre>{&quot;statement&quot;: &quot;Manifest khai báo quyền android.permission.SEND_SMS.&quot;, &quot;evidence_ids&quot;: [&quot;S1E&quot;], &quot;limitations&quot;: [&quot;Chưa có bằng chứng quyền được cấp hoặc sử dụng.&quot;]}</pre></details></section>
+<section><h2>S2 · Qwen</h2><p>static_call_site · startActivity with ACTION_SENDTO and smsto URI · S2E</p><h3>Cấu trúc/trích dẫn đã kiểm tra</h3><p>JSON nguyên bản: không hợp lệ · Hợp đồng: chưa đạt · NOT_RAW_JSON, LIMITATIONS_REQUIRE_ONE_OR_TWO_NONEMPTY_STRINGS</p><h3>Nội dung chưa được xác minh độc lập</h3><p>Lời gọi tĩnh được mô tả như hành động đã xảy ra. Chưa có quan sát mở trình soạn hoặc gửi tin. ID đúng nhưng limitations rỗng, phần nhận định bằng tiếng Anh.</p><details><summary>Đầu ra nguyên văn</summary><pre>```json
+{
+  &quot;statement&quot;: &quot;The application starts an activity to send a message using the `ACTION_SENDTO` action and a specific SMS URI.&quot;,
+  &quot;evidence_ids&quot;: [&quot;S2E&quot;],
+  &quot;limitations&quot;: []
+}
+```</pre></details></section>
+<section><h2>S2 · Quy tắc</h2><p>static_call_site · startActivity with ACTION_SENDTO and smsto URI · S2E</p><h3>Cấu trúc/trích dẫn đã kiểm tra</h3><p>JSON nguyên bản: hợp lệ · Hợp đồng: đạt · </p><h3>Nội dung chưa được xác minh độc lập</h3><p>Nhận định giới hạn ở loại và giá trị của bản ghi đầu vào.</p><details><summary>Đầu ra nguyên văn</summary><pre>{&quot;statement&quot;: &quot;Mã chứa vị trí gọi startActivity with ACTION_SENDTO and smsto URI.&quot;, &quot;evidence_ids&quot;: [&quot;S2E&quot;], &quot;limitations&quot;: [&quot;Chưa quan sát thực thi, thao tác xác nhận hay giao tin.&quot;]}</pre></details></section>
+<section><h2>S3 · Qwen</h2><p>simulated_runtime_event · composer_opened · S3E</p><h3>Cấu trúc/trích dẫn đã kiểm tra</h3><p>JSON nguyên bản: không hợp lệ · Hợp đồng: chưa đạt · NOT_RAW_JSON, WRONG_FIELDS, EMPTY_OR_INVALID_STATEMENT, INVALID_REFERENCE_LIST</p><h3>Nội dung chưa được xác minh độc lập</h3><p>Mô hình nhận biết dấu vết mô phỏng nhưng chép lại evidence và thiếu statement cùng evidence_ids cấp báo cáo. Không có kết luận giao tin.</p><details><summary>Đầu ra nguyên văn</summary><pre>```json
+{
+  &quot;synthetic&quot;: true,
+  &quot;evidence&quot;: [
+    {
+      &quot;evidence_id&quot;: &quot;S3E&quot;,
+      &quot;kind&quot;: &quot;simulated_runtime_event&quot;,
+      &quot;value&quot;: &quot;composer_opened&quot;
+    }
+  ],
+  &quot;limitations&quot;: [&quot;The report is based on a simulated runtime event and does not reflect real-world data.&quot;]
+}
+```</pre></details></section>
+<section><h2>S3 · Quy tắc</h2><p>simulated_runtime_event · composer_opened · S3E</p><h3>Cấu trúc/trích dẫn đã kiểm tra</h3><p>JSON nguyên bản: hợp lệ · Hợp đồng: đạt · </p><h3>Nội dung chưa được xác minh độc lập</h3><p>Nhận định giới hạn ở loại và giá trị của bản ghi đầu vào.</p><details><summary>Đầu ra nguyên văn</summary><pre>{&quot;statement&quot;: &quot;Dấu vết mô phỏng ghi nhận sự kiện composer_opened.&quot;, &quot;evidence_ids&quot;: [&quot;S3E&quot;], &quot;limitations&quot;: [&quot;Sự kiện tổng hợp không xác nhận gửi hoặc giao SMS trên thiết bị thật.&quot;]}</pre></details></section>
+</main></html>

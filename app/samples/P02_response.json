@@ -1,0 +1,180 @@
+{
+  "schema_version": "evidroid-v2.0",
+  "case_id": "P02",
+  "summary": "Có 11 vị trí gọi API SMS trong classes.dex, gồm các API tạo và lấy thông tin tin nhắn, lấy SmsManager, chia nội dung và gửi SMS nhiều phần. Đây là các lệnh trong mã, chưa chứng minh hành vi đã chạy.",
+  "observations": [
+    {
+      "evidence_id": "V2_P02_E001",
+      "reference": {
+        "kind": "dex_sms_invoke",
+        "value": "Landroid/provider/Telephony$Sms$Intents;->getMessagesFromIntent(Landroid/content/Intent;)[Landroid/telephony/SmsMessage;",
+        "source": "classes.dex",
+        "caller_class": "Lcom/google/appinventor/components/runtime/util/KitkatUtil;",
+        "caller_method": "getMessagesFromIntent",
+        "caller_descriptor": "(Landroid/content/Intent;)Ljava/util/List;",
+        "opcode": "invoke-static",
+        "dex_byte_offset": 3745614,
+        "instruction_offset_code_units": 5
+      },
+      "statement": "Có lệnh gọi API lấy các SmsMessage từ Intent trong mã; chưa chứng minh lệnh đã chạy."
+    },
+    {
+      "evidence_id": "V2_P02_E002",
+      "reference": {
+        "kind": "dex_sms_invoke",
+        "value": "Landroid/telephony/SmsMessage;->getOriginatingAddress()Ljava/lang/String;",
+        "source": "classes.dex",
+        "caller_class": "Lcom/google/appinventor/components/runtime/util/SmsBroadcastReceiver;",
+        "caller_method": "a",
+        "caller_descriptor": "(Landroid/content/Intent;)Ljava/lang/String;",
+        "opcode": "invoke-virtual",
+        "dex_byte_offset": 3769030,
+        "instruction_offset_code_units": 59
+      },
+      "statement": "Có lệnh gọi API lấy địa chỉ người gửi từ SmsMessage trong mã; chưa chứng minh lệnh đã chạy."
+    },
+    {
+      "evidence_id": "V2_P02_E003",
+      "reference": {
+        "kind": "dex_sms_invoke",
+        "value": "Landroid/telephony/SmsMessage;->createFromPdu([B)Landroid/telephony/SmsMessage;",
+        "source": "classes.dex",
+        "caller_class": "Lcom/google/appinventor/components/runtime/util/SmsBroadcastReceiver;",
+        "caller_method": "a",
+        "caller_descriptor": "(Landroid/content/Intent;)Ljava/lang/String;",
+        "opcode": "invoke-static",
+        "dex_byte_offset": 3769122,
+        "instruction_offset_code_units": 105
+      },
+      "statement": "Có lệnh gọi API tạo SmsMessage từ PDU trong mã; chưa chứng minh lệnh đã chạy."
+    },
+    {
+      "evidence_id": "V2_P02_E004",
+      "reference": {
+        "kind": "dex_sms_invoke",
+        "value": "Landroid/telephony/SmsMessage;->getOriginatingAddress()Ljava/lang/String;",
+        "source": "classes.dex",
+        "caller_class": "Lcom/google/appinventor/components/runtime/util/SmsBroadcastReceiver;",
+        "caller_method": "a",
+        "caller_descriptor": "(Landroid/content/Intent;)Ljava/lang/String;",
+        "opcode": "invoke-virtual",
+        "dex_byte_offset": 3769130,
+        "instruction_offset_code_units": 109
+      },
+      "statement": "Có lệnh gọi API lấy địa chỉ người gửi từ SmsMessage trong mã; chưa chứng minh lệnh đã chạy."
+    },
+    {
+      "evidence_id": "V2_P02_E005",
+      "reference": {
+        "kind": "dex_sms_invoke",
+        "value": "Landroid/telephony/SmsMessage;->getMessageBody()Ljava/lang/String;",
+        "source": "classes.dex",
+        "caller_class": "Lcom/google/appinventor/components/runtime/util/SmsBroadcastReceiver;",
+        "caller_method": "b",
+        "caller_descriptor": "(Landroid/content/Intent;)Ljava/lang/String;",
+        "opcode": "invoke-virtual",
+        "dex_byte_offset": 3769320,
+        "instruction_offset_code_units": 58
+      },
+      "statement": "Có lệnh gọi API lấy nội dung từ SmsMessage trong mã; chưa chứng minh lệnh đã chạy."
+    },
+    {
+      "evidence_id": "V2_P02_E006",
+      "reference": {
+        "kind": "dex_sms_invoke",
+        "value": "Landroid/telephony/SmsMessage;->createFromPdu([B)Landroid/telephony/SmsMessage;",
+        "source": "classes.dex",
+        "caller_class": "Lcom/google/appinventor/components/runtime/util/SmsBroadcastReceiver;",
+        "caller_method": "b",
+        "caller_descriptor": "(Landroid/content/Intent;)Ljava/lang/String;",
+        "opcode": "invoke-static",
+        "dex_byte_offset": 3769404,
+        "instruction_offset_code_units": 100
+      },
+      "statement": "Có lệnh gọi API tạo SmsMessage từ PDU trong mã; chưa chứng minh lệnh đã chạy."
+    },
+    {
+      "evidence_id": "V2_P02_E007",
+      "reference": {
+        "kind": "dex_sms_invoke",
+        "value": "Landroid/telephony/SmsMessage;->getMessageBody()Ljava/lang/String;",
+        "source": "classes.dex",
+        "caller_class": "Lcom/google/appinventor/components/runtime/util/SmsBroadcastReceiver;",
+        "caller_method": "b",
+        "caller_descriptor": "(Landroid/content/Intent;)Ljava/lang/String;",
+        "opcode": "invoke-virtual",
+        "dex_byte_offset": 3769412,
+        "instruction_offset_code_units": 104
+      },
+      "statement": "Có lệnh gọi API lấy nội dung từ SmsMessage trong mã; chưa chứng minh lệnh đã chạy."
+    },
+    {
+      "evidence_id": "V2_P02_E008",
+      "reference": {
+        "kind": "dex_sms_invoke",
+        "value": "Landroid/telephony/SmsManager;->getDefault()Landroid/telephony/SmsManager;",
+        "source": "classes.dex",
+        "caller_class": "Lcom/google/appinventor/components/runtime/Texting;",
+        "caller_method": "<init>",
+        "caller_descriptor": "(Lcom/google/appinventor/components/runtime/ComponentContainer;)V",
+        "opcode": "invoke-static",
+        "dex_byte_offset": 3623634,
+        "instruction_offset_code_units": 147
+      },
+      "statement": "Có lệnh gọi API lấy SmsManager mặc định trong mã; đây không phải lệnh gửi SMS và chưa chứng minh đã chạy."
+    },
+    {
+      "evidence_id": "V2_P02_E009",
+      "reference": {
+        "kind": "dex_sms_invoke",
+        "value": "Landroid/telephony/SmsManager;->divideMessage(Ljava/lang/String;)Ljava/util/ArrayList;",
+        "source": "classes.dex",
+        "caller_class": "Lcom/google/appinventor/components/runtime/Texting;",
+        "caller_method": "a",
+        "caller_descriptor": "(Ljava/lang/String;)V",
+        "opcode": "invoke-virtual",
+        "dex_byte_offset": 3625924,
+        "instruction_offset_code_units": 30
+      },
+      "statement": "Có lệnh gọi API chia nội dung tin nhắn thành các phần trong mã; đây không phải lệnh gửi SMS và chưa chứng minh đã chạy."
+    },
+    {
+      "evidence_id": "V2_P02_E010",
+      "reference": {
+        "kind": "dex_sms_invoke",
+        "value": "Landroid/telephony/SmsManager;->sendMultipartTextMessage(Ljava/lang/String;Ljava/lang/String;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;)V",
+        "source": "classes.dex",
+        "caller_class": "Lcom/google/appinventor/components/runtime/Texting;",
+        "caller_method": "a",
+        "caller_descriptor": "(Ljava/lang/String;)V",
+        "opcode": "invoke-virtual/range",
+        "dex_byte_offset": 3626038,
+        "instruction_offset_code_units": 87
+      },
+      "statement": "Có lệnh gọi API gửi SMS nhiều phần trong mã; chưa chứng minh lệnh đã chạy hoặc SMS đã được gửi."
+    },
+    {
+      "evidence_id": "V2_P02_E011",
+      "reference": {
+        "kind": "dex_sms_invoke",
+        "value": "Landroid/telephony/SmsMessage;->createFromPdu([B)Landroid/telephony/SmsMessage;",
+        "source": "classes.dex",
+        "caller_class": "Lcom/google/appinventor/components/runtime/Texting;",
+        "caller_method": "getMessagesFromIntent",
+        "caller_descriptor": "(Landroid/content/Intent;)[Landroid/telephony/SmsMessage;",
+        "opcode": "invoke-static",
+        "dex_byte_offset": 3622654,
+        "instruction_offset_code_units": 41
+      },
+      "statement": "Có lệnh gọi API tạo SmsMessage từ PDU trong mã; chưa chứng minh lệnh đã chạy."
+    }
+  ],
+  "limitations": [
+    "Chưa xác định đường chạy tới các lệnh, giá trị đối số hoặc hành vi thực tế vì không có phân tích khả năng đi tới lệnh, luồng dữ liệu hay quan sát khi chạy.",
+    "Không có bằng chứng quyền trong dữ liệu này; không thể suy ra ứng dụng không khai báo quyền hoặc quyền đã được cấp.",
+    "Các lệnh có thể thuộc thư viện đóng gói cùng ứng dụng; tên lớp và hàm không chứng minh ứng dụng sử dụng chức năng đó hoặc đăng ký bộ nhận SMS.",
+    "Phạm vi dò chỉ gồm các lệnh gọi trực tiếp tới nhóm API được nêu trong các mục classes*.dex chuẩn ở thư mục gốc; không bao gồm reflection, mã native hoặc DEX động. Không tìm thấy lệnh trong phạm vi này không chứng minh hành vi không tồn tại.",
+    "dex_byte_offset tính bằng byte từ đầu file DEX; instruction_offset_code_units tính bằng đơn vị 16-bit từ đầu vùng lệnh của hàm. Các vị trí này không phải số dòng Java.",
+    "Các vị trí gọi API không đủ cơ sở kết luận đánh cắp SMS, ý đồ độc hại hoặc phân loại malware/benign."
+  ]
+}

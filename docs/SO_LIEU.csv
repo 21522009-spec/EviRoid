@@ -1,0 +1,24 @@
+﻿experiment,method,metric,numerator,denominator,unit,caveat
+pilot_open_report,base,covered_findings,6,14,finding,historical exposed pilot; not independent gold
+pilot_open_report,lora,covered_findings,7,14,finding,historical exposed pilot
+pilot_open_report,base,correct_cited_findings,6,14,finding,
+pilot_open_report,lora,correct_cited_findings,6,14,finding,
+pilot_open_report,base,unsupported_count,14,,claim,denominator not verified; not a rate
+pilot_open_report,lora,unsupported_count,24,,claim,denominator not verified; not a rate
+pilot_open_report,base,raw_json_valid,0,8,report,
+pilot_open_report,lora,raw_json_valid,1,8,report,
+matched_dev_m3a,base,correct,4,8,candidate_pair,4 apps/4 groups; rules by construction; no verifier credit
+matched_dev_m3a,base,false_include,4,4,candidate_pair,4 apps/4 groups; rules by construction; no verifier credit
+matched_dev_m3a,base,missed_support,0,4,candidate_pair,4 apps/4 groups; rules by construction; no verifier credit
+matched_dev_m3a,base,abstain,0,8,candidate_pair,4 apps/4 groups; rules by construction; no verifier credit
+matched_dev_m3a,base,invalid,0,8,candidate_pair,4 apps/4 groups; rules by construction; no verifier credit
+matched_dev_m3a,lora,correct,4,8,candidate_pair,4 apps/4 groups; rules by construction; no verifier credit
+matched_dev_m3a,lora,false_include,4,4,candidate_pair,4 apps/4 groups; rules by construction; no verifier credit
+matched_dev_m3a,lora,missed_support,0,4,candidate_pair,4 apps/4 groups; rules by construction; no verifier credit
+matched_dev_m3a,lora,abstain,0,8,candidate_pair,4 apps/4 groups; rules by construction; no verifier credit
+matched_dev_m3a,lora,invalid,0,8,candidate_pair,4 apps/4 groups; rules by construction; no verifier credit
+matched_dev_m3a,rules,correct,8,8,candidate_pair,4 apps/4 groups; rules by construction; no verifier credit
+matched_dev_m3a,rules,false_include,0,4,candidate_pair,4 apps/4 groups; rules by construction; no verifier credit
+matched_dev_m3a,rules,missed_support,0,4,candidate_pair,4 apps/4 groups; rules by construction; no verifier credit
+matched_dev_m3a,rules,abstain,4,8,candidate_pair,4 apps/4 groups; rules by construction; no verifier credit
+matched_dev_m3a,rules,invalid,0,8,candidate_pair,4 apps/4 groups; rules by construction; no verifier credit

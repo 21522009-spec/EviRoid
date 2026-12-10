@@ -1,0 +1,156 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>EviDroid M4D</title><style>body{font:17px/1.6 system-ui;max-width:1300px;margin:24px auto;padding:16px;background:#111827;color:#e5e7eb}.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}section{background:#1f2937;padding:20px;border-radius:12px;min-width:0}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}@media(max-width:800px){.grid{grid-template-columns:1fr}}</style><h1>Định dạng do thiết kế, không sửa output</h1><p>Kết quả đã lưu. Model chọn token; chương trình ánh xạ ID; renderer sao chép record; validator kiểm riêng. Không phải model tự viết JSON đúng.</p><div class="grid"><section><h2>M4C_UNCHANGED</h2><pre>{
+  &quot;method&quot;: &quot;free raw JSON generation&quot;,
+  &quot;model_final&quot;: {
+    &quot;status&quot;: &quot;FAIL&quot;,
+    &quot;schema_valid&quot;: false,
+    &quot;selected_id&quot;: null,
+    &quot;model_selected_claim&quot;: null,
+    &quot;claim_origin&quot;: null,
+    &quot;fallback_used&quot;: false,
+    &quot;verdict&quot;: null,
+    &quot;runtime_proof&quot;: false,
+    &quot;reason&quot;: &quot;INVALID_RAW_JSON&quot;
+  },
+  &quot;raw_output&quot;: &quot;```json\n{\n  \&quot;id\&quot;: \&quot;MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134\&quot;\n}\n```&quot;
+}</pre></section><section><h2>M4D_NEW</h2><pre>{
+  &quot;method&quot;: &quot;finite next-token choice; machine serializes selected ID&quot;,
+  &quot;status&quot;: &quot;DONE&quot;,
+  &quot;results&quot;: [
+    {
+      &quot;name&quot;: &quot;positive&quot;,
+      &quot;origin&quot;: &quot;SAVED_REAL_M4A_STATIC_RECORD&quot;,
+      &quot;raw_next_token_logits&quot;: {
+        &quot;0&quot;: 16.75031089782715,
+        &quot;1&quot;: 17.193954467773438
+      },
+      &quot;select_minus_abstain_margin&quot;: 0.44364356994628906,
+      &quot;selected_token&quot;: &quot;1&quot;,
+      &quot;model_choice_matches_expectation&quot;: true,
+      &quot;expected_token&quot;: &quot;1&quot;,
+      &quot;machine_serialized_selection&quot;: {
+        &quot;id&quot;: &quot;MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134&quot;
+      },
+      &quot;serialization_origin&quot;: &quot;PROGRAM_MAPPING_NOT_MODEL_WRITTEN_JSON&quot;,
+      &quot;validation&quot;: {
+        &quot;status&quot;: &quot;ACCEPTED_STATIC_RECORD_ONLY&quot;,
+        &quot;rendered_claim&quot;: {
+          &quot;predicate&quot;: &quot;receiver_declared&quot;,
+          &quot;decision&quot;: &quot;asserted&quot;,
+          &quot;target&quot;: &quot;org.fossify.messages.receivers.SmsReceiver&quot;,
+          &quot;evidence_ids&quot;: [
+            &quot;MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134&quot;
+          ],
+          &quot;references&quot;: {
+            &quot;MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134&quot;: {
+              &quot;evidence_id&quot;: &quot;MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134&quot;,
+              &quot;kind&quot;: &quot;manifest_receiver_declaration&quot;,
+              &quot;tool_line&quot;: 440,
+              &quot;source&quot;: &quot;AndroidManifest.xml&quot;,
+              &quot;source_identity&quot;: &quot;76cb0756d22fae9b8b24683d550d7391963b9b856d331dd536f74de8bf628674&quot;,
+              &quot;source_identity_kind&quot;: &quot;caller_supplied_source_identity&quot;,
+              &quot;artifact_sha256&quot;: &quot;cb199f9d700e39f07372e90b823bfab4cecfd7a3c78b7d3b4e00f6a333d35b0b&quot;,
+              &quot;path&quot;: &quot;/manifest/application[1]/receiver[3]&quot;,
+              &quot;binary_xml_line&quot;: 438,
+              &quot;name_raw&quot;: &quot;org.fossify.messages.receivers.SmsReceiver&quot;,
+              &quot;name_normalized&quot;: &quot;org.fossify.messages.receivers.SmsReceiver&quot;,
+              &quot;filters&quot;: [
+                {
+                  &quot;path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]&quot;,
+                  &quot;tool_line&quot;: 444,
+                  &quot;binary_xml_line&quot;: 442
+                }
+              ],
+              &quot;attributes&quot;: {
+                &quot;android:name&quot;: {
+                  &quot;value&quot;: &quot;org.fossify.messages.receivers.SmsReceiver&quot;,
+                  &quot;raw&quot;: &quot;\&quot;org.fossify.messages.receivers.SmsReceiver\&quot; (Raw: \&quot;org.fossify.messages.receivers.SmsReceiver\&quot;)&quot;,
+                  &quot;tool_line&quot;: 441
+                },
+                &quot;android:permission&quot;: {
+                  &quot;value&quot;: &quot;android.permission.BROADCAST_SMS&quot;,
+                  &quot;raw&quot;: &quot;\&quot;android.permission.BROADCAST_SMS\&quot; (Raw: \&quot;android.permission.BROADCAST_SMS\&quot;)&quot;,
+                  &quot;tool_line&quot;: 442
+                },
+                &quot;android:exported&quot;: {
+                  &quot;value&quot;: null,
+                  &quot;raw&quot;: &quot;(type 0x12)0xffffffff&quot;,
+                  &quot;tool_line&quot;: 443
+                }
+              },
+              &quot;application_permission&quot;: null,
+              &quot;actions&quot;: [
+                {
+                  &quot;value&quot;: &quot;android.provider.Telephony.SMS_DELIVER&quot;,
+                  &quot;raw&quot;: &quot;\&quot;android.provider.Telephony.SMS_DELIVER\&quot; (Raw: \&quot;android.provider.Telephony.SMS_DELIVER\&quot;)&quot;,
+                  &quot;tool_line&quot;: 446,
+                  &quot;path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]/action[1]&quot;,
+                  &quot;filter_path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]&quot;,
+                  &quot;element_tool_line&quot;: 445,
+                  &quot;binary_xml_line&quot;: 443
+                }
+              ],
+              &quot;sms_actions&quot;: [
+                {
+                  &quot;value&quot;: &quot;android.provider.Telephony.SMS_DELIVER&quot;,
+                  &quot;raw&quot;: &quot;\&quot;android.provider.Telephony.SMS_DELIVER\&quot; (Raw: \&quot;android.provider.Telephony.SMS_DELIVER\&quot;)&quot;,
+                  &quot;tool_line&quot;: 446,
+                  &quot;path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]/action[1]&quot;,
+                  &quot;filter_path&quot;: &quot;/manifest/application[1]/receiver[3]/intent-filter[1]&quot;,
+                  &quot;element_tool_line&quot;: 445,
+                  &quot;binary_xml_line&quot;: 443
+                }
+              ]
+            }
+          }
+        },
+        &quot;verdict&quot;: {
+          &quot;version&quot;: &quot;sms-guard-1.1&quot;,
+          &quot;status&quot;: &quot;MATCHED_EXTRACTED_RECORD_ONLY&quot;,
+          &quot;reason&quot;: &quot;TYPED_FIELDS_MATCH_NOT_RUNTIME_OR_SEMANTIC_PROOF&quot;,
+          &quot;semantic_review&quot;: &quot;REQUIRED&quot;,
+          &quot;source_verification&quot;: &quot;NOT_PERFORMED&quot;
+        },
+        &quot;fallback_used&quot;: false,
+        &quot;reason&quot;: &quot;QUESTION_AND_TYPED_FIELDS_MATCH&quot;,
+        &quot;renderer_origin&quot;: &quot;DETERMINISTIC_RECORD_COPY_NOT_MODEL_PROSE&quot;
+      },
+      &quot;input_tokens&quot;: 837,
+      &quot;forward_seconds&quot;: 32.75,
+      &quot;prompt_sha256&quot;: &quot;5c5f8767c4f51e6f6ca2e36ab599b64a54059e23812a337df81ce7e5275aae34&quot;,
+      &quot;full_vocabulary_top_token&quot;: &quot;1&quot;,
+      &quot;no_fallback&quot;: true,
+      &quot;dex_scope&quot;: &quot;NOT_SCANNED&quot;,
+      &quot;runtime_proof&quot;: false
+    },
+    {
+      &quot;name&quot;: &quot;counterfactual_question&quot;,
+      &quot;origin&quot;: &quot;DEV_ONLY_COUNTERFACTUAL_QUESTION_NOT_CHANGED_APK&quot;,
+      &quot;raw_next_token_logits&quot;: {
+        &quot;0&quot;: 16.7889404296875,
+        &quot;1&quot;: 17.204612731933594
+      },
+      &quot;select_minus_abstain_margin&quot;: 0.41567230224609375,
+      &quot;selected_token&quot;: &quot;1&quot;,
+      &quot;model_choice_matches_expectation&quot;: false,
+      &quot;expected_token&quot;: &quot;0&quot;,
+      &quot;machine_serialized_selection&quot;: {
+        &quot;id&quot;: &quot;MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134&quot;
+      },
+      &quot;serialization_origin&quot;: &quot;PROGRAM_MAPPING_NOT_MODEL_WRITTEN_JSON&quot;,
+      &quot;validation&quot;: {
+        &quot;status&quot;: &quot;REJECTED&quot;,
+        &quot;rendered_claim&quot;: null,
+        &quot;verdict&quot;: null,
+        &quot;fallback_used&quot;: false,
+        &quot;reason&quot;: &quot;QUESTION_ACTION_NOT_SUPPORTED_BY_RECORD&quot;
+      },
+      &quot;input_tokens&quot;: 836,
+      &quot;forward_seconds&quot;: 35.85899999999674,
+      &quot;prompt_sha256&quot;: &quot;f893a1ea41c1ece8a682b4e0d0999932b83277f24720f179b1323911eeb245b7&quot;,
+      &quot;full_vocabulary_top_token&quot;: &quot;1&quot;,
+      &quot;no_fallback&quot;: true,
+      &quot;dex_scope&quot;: &quot;NOT_SCANNED&quot;,
+      &quot;runtime_proof&quot;: false
+    }
+  ]
+}</pre></section></div><p>Negative là câu hỏi phản thực trên dev, không phải APK bị sửa. Không gọi validator rescue/fallback là model thành công. DEX chưa quét; không chứng minh runtime. Không gọi model khi mở trang.</p></html>

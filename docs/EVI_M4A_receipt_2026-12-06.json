@@ -1,0 +1,12 @@
+{
+  "version": "local-apk-demo-1.0",
+  "input_apk_sha256": "76cb0756d22fae9b8b24683d550d7391963b9b856d331dd536f74de8bf628674",
+  "focused_tests_passed": 25,
+  "sha256": {
+    "research_v3/local_apk_demo_m4a.py": "ba02c27188df7942a77725e20f59e9a8f9067b4f0f4dec762f2cdc94331a3552",
+    "research_v3\\local_m4a_20261206\\results.json": "208314733c0a1cb01790593489f23f6f22971e1987e712987d8a39f4882d7dc2",
+    "research_v3\\local_m4a_20261206\\report.html": "b06d1ff97e3d2a2f92a315999a4d57d66aecd27aa855d72b8fc1752c0de19bac",
+    "research_v3\\local_m4a_20261206\\aapt.xmltree.txt": "cb199f9d700e39f07372e90b823bfab4cecfd7a3c78b7d3b4e00f6a333d35b0b",
+    "research_v3\\local_m4a_20261206\\aapt2.xmltree.txt": "ca86b641c5234d631cfe3c43a8e39db983d967b1e4ce73b5d4bf4acfa8429b16"
+  }
+}

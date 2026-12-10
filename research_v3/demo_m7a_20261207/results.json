@@ -1,0 +1,263 @@
+{
+  "version": "sms-replay-m7a-1.0",
+  "new_inference_count": 0,
+  "rows": [
+    {
+      "name": "positive",
+      "mode": "REPLAY_SAVED_REAL_QWEN_CHOICE_NO_NEW_INFERENCE",
+      "question": "Which catalog record supports the static declaration of a receiver for action android.provider.Telephony.SMS_DELIVER?",
+      "source_origin": "SAVED_REAL_M4A_STATIC_RECORD",
+      "record": {
+        "evidence_id": "MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134",
+        "kind": "manifest_receiver_declaration",
+        "tool_line": 440,
+        "source": "AndroidManifest.xml",
+        "source_identity": "76cb0756d22fae9b8b24683d550d7391963b9b856d331dd536f74de8bf628674",
+        "source_identity_kind": "caller_supplied_source_identity",
+        "artifact_sha256": "cb199f9d700e39f07372e90b823bfab4cecfd7a3c78b7d3b4e00f6a333d35b0b",
+        "path": "/manifest/application[1]/receiver[3]",
+        "binary_xml_line": 438,
+        "name_raw": "org.fossify.messages.receivers.SmsReceiver",
+        "name_normalized": "org.fossify.messages.receivers.SmsReceiver",
+        "filters": [
+          {
+            "path": "/manifest/application[1]/receiver[3]/intent-filter[1]",
+            "tool_line": 444,
+            "binary_xml_line": 442
+          }
+        ],
+        "attributes": {
+          "android:name": {
+            "value": "org.fossify.messages.receivers.SmsReceiver",
+            "raw": "\"org.fossify.messages.receivers.SmsReceiver\" (Raw: \"org.fossify.messages.receivers.SmsReceiver\")",
+            "tool_line": 441
+          },
+          "android:permission": {
+            "value": "android.permission.BROADCAST_SMS",
+            "raw": "\"android.permission.BROADCAST_SMS\" (Raw: \"android.permission.BROADCAST_SMS\")",
+            "tool_line": 442
+          },
+          "android:exported": {
+            "value": null,
+            "raw": "(type 0x12)0xffffffff",
+            "tool_line": 443
+          }
+        },
+        "application_permission": null,
+        "actions": [
+          {
+            "value": "android.provider.Telephony.SMS_DELIVER",
+            "raw": "\"android.provider.Telephony.SMS_DELIVER\" (Raw: \"android.provider.Telephony.SMS_DELIVER\")",
+            "tool_line": 446,
+            "path": "/manifest/application[1]/receiver[3]/intent-filter[1]/action[1]",
+            "filter_path": "/manifest/application[1]/receiver[3]/intent-filter[1]",
+            "element_tool_line": 445,
+            "binary_xml_line": 443
+          }
+        ],
+        "sms_actions": [
+          {
+            "value": "android.provider.Telephony.SMS_DELIVER",
+            "raw": "\"android.provider.Telephony.SMS_DELIVER\" (Raw: \"android.provider.Telephony.SMS_DELIVER\")",
+            "tool_line": 446,
+            "path": "/manifest/application[1]/receiver[3]/intent-filter[1]/action[1]",
+            "filter_path": "/manifest/application[1]/receiver[3]/intent-filter[1]",
+            "element_tool_line": 445,
+            "binary_xml_line": 443
+          }
+        ]
+      },
+      "selected_token": "1",
+      "selected_id": "MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134",
+      "saved_logits": {
+        "0": 16.75031089782715,
+        "1": 17.193954467773438
+      },
+      "validation": {
+        "status": "ACCEPTED_STATIC_RECORD_ONLY",
+        "rendered_claim": {
+          "predicate": "receiver_declared",
+          "decision": "asserted",
+          "target": "org.fossify.messages.receivers.SmsReceiver",
+          "evidence_ids": [
+            "MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134"
+          ],
+          "references": {
+            "MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134": {
+              "evidence_id": "MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134",
+              "kind": "manifest_receiver_declaration",
+              "tool_line": 440,
+              "source": "AndroidManifest.xml",
+              "source_identity": "76cb0756d22fae9b8b24683d550d7391963b9b856d331dd536f74de8bf628674",
+              "source_identity_kind": "caller_supplied_source_identity",
+              "artifact_sha256": "cb199f9d700e39f07372e90b823bfab4cecfd7a3c78b7d3b4e00f6a333d35b0b",
+              "path": "/manifest/application[1]/receiver[3]",
+              "binary_xml_line": 438,
+              "name_raw": "org.fossify.messages.receivers.SmsReceiver",
+              "name_normalized": "org.fossify.messages.receivers.SmsReceiver",
+              "filters": [
+                {
+                  "path": "/manifest/application[1]/receiver[3]/intent-filter[1]",
+                  "tool_line": 444,
+                  "binary_xml_line": 442
+                }
+              ],
+              "attributes": {
+                "android:name": {
+                  "value": "org.fossify.messages.receivers.SmsReceiver",
+                  "raw": "\"org.fossify.messages.receivers.SmsReceiver\" (Raw: \"org.fossify.messages.receivers.SmsReceiver\")",
+                  "tool_line": 441
+                },
+                "android:permission": {
+                  "value": "android.permission.BROADCAST_SMS",
+                  "raw": "\"android.permission.BROADCAST_SMS\" (Raw: \"android.permission.BROADCAST_SMS\")",
+                  "tool_line": 442
+                },
+                "android:exported": {
+                  "value": null,
+                  "raw": "(type 0x12)0xffffffff",
+                  "tool_line": 443
+                }
+              },
+              "application_permission": null,
+              "actions": [
+                {
+                  "value": "android.provider.Telephony.SMS_DELIVER",
+                  "raw": "\"android.provider.Telephony.SMS_DELIVER\" (Raw: \"android.provider.Telephony.SMS_DELIVER\")",
+                  "tool_line": 446,
+                  "path": "/manifest/application[1]/receiver[3]/intent-filter[1]/action[1]",
+                  "filter_path": "/manifest/application[1]/receiver[3]/intent-filter[1]",
+                  "element_tool_line": 445,
+                  "binary_xml_line": 443
+                }
+              ],
+              "sms_actions": [
+                {
+                  "value": "android.provider.Telephony.SMS_DELIVER",
+                  "raw": "\"android.provider.Telephony.SMS_DELIVER\" (Raw: \"android.provider.Telephony.SMS_DELIVER\")",
+                  "tool_line": 446,
+                  "path": "/manifest/application[1]/receiver[3]/intent-filter[1]/action[1]",
+                  "filter_path": "/manifest/application[1]/receiver[3]/intent-filter[1]",
+                  "element_tool_line": 445,
+                  "binary_xml_line": 443
+                }
+              ]
+            }
+          }
+        },
+        "verdict": {
+          "version": "sms-guard-1.1",
+          "status": "MATCHED_EXTRACTED_RECORD_ONLY",
+          "reason": "TYPED_FIELDS_MATCH_NOT_RUNTIME_OR_SEMANTIC_PROOF",
+          "semantic_review": "REQUIRED",
+          "source_verification": "NOT_PERFORMED"
+        },
+        "fallback_used": false,
+        "reason": "QUESTION_AND_TYPED_FIELDS_MATCH",
+        "renderer_origin": "DETERMINISTIC_RECORD_COPY_NOT_MODEL_PROSE"
+      },
+      "claim_origin": "DETERMINISTIC_RENDERER_NOT_MODEL_PROSE",
+      "new_inference": false
+    },
+    {
+      "name": "counterfactual_question",
+      "mode": "REPLAY_SAVED_REAL_QWEN_CHOICE_NO_NEW_INFERENCE",
+      "question": "Which catalog record supports the static declaration of a receiver for action android.provider.Telephony.SMS_RECEIVED?",
+      "source_origin": "DEV_ONLY_COUNTERFACTUAL_QUESTION_NOT_CHANGED_APK",
+      "record": {
+        "evidence_id": "MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134",
+        "kind": "manifest_receiver_declaration",
+        "tool_line": 440,
+        "source": "AndroidManifest.xml",
+        "source_identity": "76cb0756d22fae9b8b24683d550d7391963b9b856d331dd536f74de8bf628674",
+        "source_identity_kind": "caller_supplied_source_identity",
+        "artifact_sha256": "cb199f9d700e39f07372e90b823bfab4cecfd7a3c78b7d3b4e00f6a333d35b0b",
+        "path": "/manifest/application[1]/receiver[3]",
+        "binary_xml_line": 438,
+        "name_raw": "org.fossify.messages.receivers.SmsReceiver",
+        "name_normalized": "org.fossify.messages.receivers.SmsReceiver",
+        "filters": [
+          {
+            "path": "/manifest/application[1]/receiver[3]/intent-filter[1]",
+            "tool_line": 444,
+            "binary_xml_line": 442
+          }
+        ],
+        "attributes": {
+          "android:name": {
+            "value": "org.fossify.messages.receivers.SmsReceiver",
+            "raw": "\"org.fossify.messages.receivers.SmsReceiver\" (Raw: \"org.fossify.messages.receivers.SmsReceiver\")",
+            "tool_line": 441
+          },
+          "android:permission": {
+            "value": "android.permission.BROADCAST_SMS",
+            "raw": "\"android.permission.BROADCAST_SMS\" (Raw: \"android.permission.BROADCAST_SMS\")",
+            "tool_line": 442
+          },
+          "android:exported": {
+            "value": null,
+            "raw": "(type 0x12)0xffffffff",
+            "tool_line": 443
+          }
+        },
+        "application_permission": null,
+        "actions": [
+          {
+            "value": "android.provider.Telephony.SMS_DELIVER",
+            "raw": "\"android.provider.Telephony.SMS_DELIVER\" (Raw: \"android.provider.Telephony.SMS_DELIVER\")",
+            "tool_line": 446,
+            "path": "/manifest/application[1]/receiver[3]/intent-filter[1]/action[1]",
+            "filter_path": "/manifest/application[1]/receiver[3]/intent-filter[1]",
+            "element_tool_line": 445,
+            "binary_xml_line": 443
+          }
+        ],
+        "sms_actions": [
+          {
+            "value": "android.provider.Telephony.SMS_DELIVER",
+            "raw": "\"android.provider.Telephony.SMS_DELIVER\" (Raw: \"android.provider.Telephony.SMS_DELIVER\")",
+            "tool_line": 446,
+            "path": "/manifest/application[1]/receiver[3]/intent-filter[1]/action[1]",
+            "filter_path": "/manifest/application[1]/receiver[3]/intent-filter[1]",
+            "element_tool_line": 445,
+            "binary_xml_line": 443
+          }
+        ]
+      },
+      "selected_token": "1",
+      "selected_id": "MR_3818b9ce9f929c7473ea265d13ac41209ce9af6043463f1933f1710a200ff134",
+      "saved_logits": {
+        "0": 16.7889404296875,
+        "1": 17.204612731933594
+      },
+      "validation": {
+        "status": "REJECTED",
+        "rendered_claim": null,
+        "verdict": null,
+        "fallback_used": false,
+        "reason": "QUESTION_ACTION_NOT_SUPPORTED_BY_RECORD"
+      },
+      "claim_origin": "DETERMINISTIC_RENDERER_NOT_MODEL_PROSE",
+      "new_inference": false
+    },
+    {
+      "name": "insufficient_fixture",
+      "mode": "SYNTHETIC_ABSTAIN_NO_MODEL_CALL",
+      "question": "Có bằng chứng được cung cấp cho receiver SMS_DELIVER không?",
+      "source_origin": "FIXTURE_EMPTY_PACK_NOT_AN_APK_SCAN",
+      "record": null,
+      "selected_token": null,
+      "selected_id": null,
+      "validation": {
+        "status": "MODEL_ABSTAINED",
+        "rendered_claim": null,
+        "verdict": null,
+        "fallback_used": false,
+        "reason": "NO_CLAIM_NOT_SAFETY_PROOF"
+      },
+      "display_status": "FIXTURE_ABSTAINED",
+      "new_inference": false,
+      "note": "Trạng thái MODEL_ABSTAINED là tên nhánh của validator dùng lại; ở ca này abstain do fixture cung cấp, không phải lựa chọn AI. Không có nguồn; không kết luận ứng dụng không có hành vi."
+    }
+  ]
+}

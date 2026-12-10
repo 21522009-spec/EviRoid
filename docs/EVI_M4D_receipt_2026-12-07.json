@@ -1,0 +1,14 @@
+{
+  "version": "numbered-lane-1.0",
+  "forward_passes": 2,
+  "focused_tests_passed": 31,
+  "sha256": {
+    "research_v3/numbered_lane_m4d.py": "02b3dacbef2ca01dedc45774b9112ff66977927b759ef05dae943f7ce135a4ae",
+    "research_v3/test_numbered_lane_m4d.py": "9227ef01223eaf185b2b655fdcb4deffbe3c9f532c0b8f0389125f5219c50d10",
+    "research_v3\\numbered_m4d_20261207\\protocol.json": "f875e892c1d7eb7150e70980ef0dd91da4fdb553f94b0bedaad50d5417c7cf0a",
+    "research_v3\\numbered_m4d_20261207\\results.json": "dd14e32c906d2da5e10faca50a630c262b22a517873797dacc3ff3b8e35d5b83",
+    "research_v3\\numbered_m4d_20261207\\comparison.json": "5ac2e1d9740f062106aebfab81391d37c0c1dc7842af0a10524ec8a5749e9e63",
+    "research_v3\\numbered_m4d_20261207\\report.html": "4d99ccb2d654aba67041eaf6d353f610903d88943a009f5679cbb0835d013b54",
+    "research_v3\\numbered_m4d_20261207\\model_metadata.json": "fae3778393a3656498486ce520d59da057e00d6a94157a598d5ff61558f4f20a"
+  }
+}

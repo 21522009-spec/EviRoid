@@ -1,0 +1,543 @@
+{
+  "P01": {
+    "status": "OK",
+    "sms_action_scope": [
+      "android.provider.Telephony.SMS_DELIVER",
+      "android.provider.Telephony.SMS_RECEIVED",
+      "android.provider.Telephony.WAP_PUSH_DELIVER",
+      "android.provider.Telephony.WAP_PUSH_RECEIVED"
+    ],
+    "package": {
+      "value": "com.mysocial.harun",
+      "raw": "\"com.mysocial.harun\" (Raw: \"com.mysocial.harun\")",
+      "tool_line": 8
+    },
+    "receivers": [],
+    "receiver_count": 0,
+    "sms_receiver_count": 0,
+    "limitations": [
+      "Khai báo receiver và intent-filter không chứng minh receiver đã nhận SMS.",
+      "Không tìm thấy khai báo không loại trừ đăng ký receiver động trong mã.",
+      "Thuộc tính vắng mặt hoặc tham chiếu tài nguyên chưa được suy diễn thành giá trị hiệu lực.",
+      "Vị trí là dòng đầu ra aapt, không phải số dòng Java hay XML nguồn."
+    ],
+    "apk_sha256": "0eb84506f8ea511d8d4a6aeb807309a9d98295a08c69520d4c24ec90578d37ec",
+    "artifact": "research_v3\\manifest_sources\\P01_xmltree.txt",
+    "artifact_sha256": "61bbeec7a9e9e852ff234f496413b89a3226239a2bf46e681a3fe21c487f4ace",
+    "aapt_sha256": "c528418af0c5152650d9532485f371e8eed98e1436d1ab1a197580b97917b561"
+  },
+  "P02": {
+    "status": "OK",
+    "sms_action_scope": [
+      "android.provider.Telephony.SMS_DELIVER",
+      "android.provider.Telephony.SMS_RECEIVED",
+      "android.provider.Telephony.WAP_PUSH_DELIVER",
+      "android.provider.Telephony.WAP_PUSH_RECEIVED"
+    ],
+    "package": {
+      "value": "com.Aala.Hazrat.Naat.in.hindi",
+      "raw": "\"com.Aala.Hazrat.Naat.in.hindi\" (Raw: \"com.Aala.Hazrat.Naat.in.hindi\")",
+      "tool_line": 7
+    },
+    "receivers": [],
+    "receiver_count": 0,
+    "sms_receiver_count": 0,
+    "limitations": [
+      "Khai báo receiver và intent-filter không chứng minh receiver đã nhận SMS.",
+      "Không tìm thấy khai báo không loại trừ đăng ký receiver động trong mã.",
+      "Thuộc tính vắng mặt hoặc tham chiếu tài nguyên chưa được suy diễn thành giá trị hiệu lực.",
+      "Vị trí là dòng đầu ra aapt, không phải số dòng Java hay XML nguồn."
+    ],
+    "apk_sha256": "0a192a763dae5b550171e4358cd609b89b1777daed5573e761367f9d58f7fe9b",
+    "artifact": "research_v3\\manifest_sources\\P02_xmltree.txt",
+    "artifact_sha256": "f5430ae954fd82fdb3f675d28dcaedfe40e13b868d0f9ee6dd9fc42922bfe444",
+    "aapt_sha256": "c528418af0c5152650d9532485f371e8eed98e1436d1ab1a197580b97917b561"
+  },
+  "P03": {
+    "status": "OK",
+    "sms_action_scope": [
+      "android.provider.Telephony.SMS_DELIVER",
+      "android.provider.Telephony.SMS_RECEIVED",
+      "android.provider.Telephony.WAP_PUSH_DELIVER",
+      "android.provider.Telephony.WAP_PUSH_RECEIVED"
+    ],
+    "package": {
+      "value": "com.exlivinapps.radiodimensionesuono2softappit",
+      "raw": "\"com.exlivinapps.radiodimensionesuono2softappit\" (Raw: \"com.exlivinapps.radiodimensionesuono2softappit\")",
+      "tool_line": 6
+    },
+    "receivers": [
+      {
+        "kind": "manifest_receiver_declaration",
+        "tool_line": 91,
+        "attributes": {
+          "android:name": {
+            "value": "com.startapp.android.publish.common.metaData.BootCompleteListener",
+            "raw": "\"com.startapp.android.publish.common.metaData.BootCompleteListener\" (Raw: \"com.startapp.android.publish.common.metaData.BootCompleteListener\")",
+            "tool_line": 92
+          }
+        },
+        "application_permission": null,
+        "actions": [
+          {
+            "value": "android.intent.action.BOOT_COMPLETED",
+            "raw": "\"android.intent.action.BOOT_COMPLETED\" (Raw: \"android.intent.action.BOOT_COMPLETED\")",
+            "tool_line": 95
+          }
+        ],
+        "sms_actions": [],
+        "evidence_id": "M1_P03_R001"
+      }
+    ],
+    "receiver_count": 1,
+    "sms_receiver_count": 0,
+    "limitations": [
+      "Khai báo receiver và intent-filter không chứng minh receiver đã nhận SMS.",
+      "Không tìm thấy khai báo không loại trừ đăng ký receiver động trong mã.",
+      "Thuộc tính vắng mặt hoặc tham chiếu tài nguyên chưa được suy diễn thành giá trị hiệu lực.",
+      "Vị trí là dòng đầu ra aapt, không phải số dòng Java hay XML nguồn."
+    ],
+    "apk_sha256": "0d99da1f4645e94075c7b5eb65495f67a01fdb887c55b09d7113d228af4adc51",
+    "artifact": "research_v3\\manifest_sources\\P03_xmltree.txt",
+    "artifact_sha256": "041079e0a7b7b7db728db040e83b5624a563132cbbe2eeef820760e6d81ac5db",
+    "aapt_sha256": "c528418af0c5152650d9532485f371e8eed98e1436d1ab1a197580b97917b561"
+  },
+  "P04": {
+    "status": "OK",
+    "sms_action_scope": [
+      "android.provider.Telephony.SMS_DELIVER",
+      "android.provider.Telephony.SMS_RECEIVED",
+      "android.provider.Telephony.WAP_PUSH_DELIVER",
+      "android.provider.Telephony.WAP_PUSH_RECEIVED"
+    ],
+    "package": {
+      "value": "com.sl.yindies",
+      "raw": "\"com.sl.yindies\" (Raw: \"com.sl.yindies\")",
+      "tool_line": 7
+    },
+    "receivers": [
+      {
+        "kind": "manifest_receiver_declaration",
+        "tool_line": 692,
+        "attributes": {
+          "android:name": {
+            "value": "com.sl.yindies.broadcast.NetBroadcastReceiver",
+            "raw": "\"com.sl.yindies.broadcast.NetBroadcastReceiver\" (Raw: \"com.sl.yindies.broadcast.NetBroadcastReceiver\")",
+            "tool_line": 693
+          }
+        },
+        "application_permission": null,
+        "actions": [
+          {
+            "value": "android.net.conn.CONNECTIVITY_CHANGE",
+            "raw": "\"android.net.conn.CONNECTIVITY_CHANGE\" (Raw: \"android.net.conn.CONNECTIVITY_CHANGE\")",
+            "tool_line": 696
+          }
+        ],
+        "sms_actions": [],
+        "evidence_id": "M1_P04_R001"
+      },
+      {
+        "kind": "manifest_receiver_declaration",
+        "tool_line": 716,
+        "attributes": {
+          "android:name": {
+            "value": "com.taobao.accs.EventReceiver",
+            "raw": "\"com.taobao.accs.EventReceiver\" (Raw: \"com.taobao.accs.EventReceiver\")",
+            "tool_line": 717
+          },
+          "android:process": {
+            "value": ":channel",
+            "raw": "\":channel\" (Raw: \":channel\")",
+            "tool_line": 718
+          }
+        },
+        "application_permission": null,
+        "actions": [
+          {
+            "value": "android.intent.action.BOOT_COMPLETED",
+            "raw": "\"android.intent.action.BOOT_COMPLETED\" (Raw: \"android.intent.action.BOOT_COMPLETED\")",
+            "tool_line": 721
+          },
+          {
+            "value": "android.net.conn.CONNECTIVITY_CHANGE",
+            "raw": "\"android.net.conn.CONNECTIVITY_CHANGE\" (Raw: \"android.net.conn.CONNECTIVITY_CHANGE\")",
+            "tool_line": 724
+          },
+          {
+            "value": "android.intent.action.PACKAGE_REMOVED",
+            "raw": "\"android.intent.action.PACKAGE_REMOVED\" (Raw: \"android.intent.action.PACKAGE_REMOVED\")",
+            "tool_line": 727
+          },
+          {
+            "value": "android.intent.action.USER_PRESENT",
+            "raw": "\"android.intent.action.USER_PRESENT\" (Raw: \"android.intent.action.USER_PRESENT\")",
+            "tool_line": 732
+          }
+        ],
+        "sms_actions": [],
+        "evidence_id": "M1_P04_R002"
+      },
+      {
+        "kind": "manifest_receiver_declaration",
+        "tool_line": 733,
+        "attributes": {
+          "android:name": {
+            "value": "com.taobao.accs.ServiceReceiver",
+            "raw": "\"com.taobao.accs.ServiceReceiver\" (Raw: \"com.taobao.accs.ServiceReceiver\")",
+            "tool_line": 734
+          },
+          "android:process": {
+            "value": ":channel",
+            "raw": "\":channel\" (Raw: \":channel\")",
+            "tool_line": 735
+          }
+        },
+        "application_permission": null,
+        "actions": [
+          {
+            "value": "com.taobao.accs.intent.action.COMMAND",
+            "raw": "\"com.taobao.accs.intent.action.COMMAND\" (Raw: \"com.taobao.accs.intent.action.COMMAND\")",
+            "tool_line": 738
+          },
+          {
+            "value": "com.taobao.accs.intent.action.START_FROM_AGOO",
+            "raw": "\"com.taobao.accs.intent.action.START_FROM_AGOO\" (Raw: \"com.taobao.accs.intent.action.START_FROM_AGOO\")",
+            "tool_line": 741
+          }
+        ],
+        "sms_actions": [],
+        "evidence_id": "M1_P04_R003"
+      },
+      {
+        "kind": "manifest_receiver_declaration",
+        "tool_line": 765,
+        "attributes": {
+          "android:name": {
+            "value": "com.taobao.agoo.AgooCommondReceiver",
+            "raw": "\"com.taobao.agoo.AgooCommondReceiver\" (Raw: \"com.taobao.agoo.AgooCommondReceiver\")",
+            "tool_line": 766
+          },
+          "android:exported": {
+            "value": null,
+            "raw": "(type 0x12)0xffffffff",
+            "tool_line": 767
+          },
+          "android:process": {
+            "value": ":channel",
+            "raw": "\":channel\" (Raw: \":channel\")",
+            "tool_line": 768
+          }
+        },
+        "application_permission": null,
+        "actions": [
+          {
+            "value": "com.sl.yindies.intent.action.COMMAND",
+            "raw": "\"com.sl.yindies.intent.action.COMMAND\" (Raw: \"com.sl.yindies.intent.action.COMMAND\")",
+            "tool_line": 771
+          },
+          {
+            "value": "android.intent.action.PACKAGE_REMOVED",
+            "raw": "\"android.intent.action.PACKAGE_REMOVED\" (Raw: \"android.intent.action.PACKAGE_REMOVED\")",
+            "tool_line": 774
+          }
+        ],
+        "sms_actions": [],
+        "evidence_id": "M1_P04_R004"
+      },
+      {
+        "kind": "manifest_receiver_declaration",
+        "tool_line": 784,
+        "attributes": {
+          "android:name": {
+            "value": "com.umeng.message.NotificationProxyBroadcastReceiver",
+            "raw": "\"com.umeng.message.NotificationProxyBroadcastReceiver\" (Raw: \"com.umeng.message.NotificationProxyBroadcastReceiver\")",
+            "tool_line": 785
+          },
+          "android:exported": {
+            "value": null,
+            "raw": "(type 0x12)0x0",
+            "tool_line": 786
+          }
+        },
+        "application_permission": null,
+        "actions": [],
+        "sms_actions": [],
+        "evidence_id": "M1_P04_R005"
+      }
+    ],
+    "receiver_count": 5,
+    "sms_receiver_count": 0,
+    "limitations": [
+      "Khai báo receiver và intent-filter không chứng minh receiver đã nhận SMS.",
+      "Không tìm thấy khai báo không loại trừ đăng ký receiver động trong mã.",
+      "Thuộc tính vắng mặt hoặc tham chiếu tài nguyên chưa được suy diễn thành giá trị hiệu lực.",
+      "Vị trí là dòng đầu ra aapt, không phải số dòng Java hay XML nguồn."
+    ],
+    "apk_sha256": "146e1eff26c4f3e4da8e4a919ddc9fd23d0bcec6d31df7831bbdf713bd769c04",
+    "artifact": "research_v3\\manifest_sources\\P04_xmltree.txt",
+    "artifact_sha256": "d4dd75fa8f4b0c5936558ec1c7e3355a2926e343ad36a9c18d41a6d57f4d06a0",
+    "aapt_sha256": "c528418af0c5152650d9532485f371e8eed98e1436d1ab1a197580b97917b561"
+  },
+  "P05": {
+    "status": "OK",
+    "sms_action_scope": [
+      "android.provider.Telephony.SMS_DELIVER",
+      "android.provider.Telephony.SMS_RECEIVED",
+      "android.provider.Telephony.WAP_PUSH_DELIVER",
+      "android.provider.Telephony.WAP_PUSH_RECEIVED"
+    ],
+    "package": {
+      "value": "com.zmlc.zm_app",
+      "raw": "\"com.zmlc.zm_app\" (Raw: \"com.zmlc.zm_app\")",
+      "tool_line": 3
+    },
+    "receivers": [
+      {
+        "kind": "manifest_receiver_declaration",
+        "tool_line": 720,
+        "attributes": {
+          "android:name": {
+            "value": "com.taobao.accs.EventReceiver",
+            "raw": "\"com.taobao.accs.EventReceiver\" (Raw: \"com.taobao.accs.EventReceiver\")",
+            "tool_line": 721
+          },
+          "android:process": {
+            "value": ":channel",
+            "raw": "\":channel\" (Raw: \":channel\")",
+            "tool_line": 722
+          }
+        },
+        "application_permission": null,
+        "actions": [
+          {
+            "value": "android.intent.action.BOOT_COMPLETED",
+            "raw": "\"android.intent.action.BOOT_COMPLETED\" (Raw: \"android.intent.action.BOOT_COMPLETED\")",
+            "tool_line": 725
+          },
+          {
+            "value": "android.net.conn.CONNECTIVITY_CHANGE",
+            "raw": "\"android.net.conn.CONNECTIVITY_CHANGE\" (Raw: \"android.net.conn.CONNECTIVITY_CHANGE\")",
+            "tool_line": 728
+          },
+          {
+            "value": "android.intent.action.PACKAGE_REMOVED",
+            "raw": "\"android.intent.action.PACKAGE_REMOVED\" (Raw: \"android.intent.action.PACKAGE_REMOVED\")",
+            "tool_line": 731
+          },
+          {
+            "value": "android.intent.action.USER_PRESENT",
+            "raw": "\"android.intent.action.USER_PRESENT\" (Raw: \"android.intent.action.USER_PRESENT\")",
+            "tool_line": 736
+          }
+        ],
+        "sms_actions": [],
+        "evidence_id": "M1_P05_R001"
+      },
+      {
+        "kind": "manifest_receiver_declaration",
+        "tool_line": 737,
+        "attributes": {
+          "android:name": {
+            "value": "com.taobao.accs.ServiceReceiver",
+            "raw": "\"com.taobao.accs.ServiceReceiver\" (Raw: \"com.taobao.accs.ServiceReceiver\")",
+            "tool_line": 738
+          },
+          "android:process": {
+            "value": ":channel",
+            "raw": "\":channel\" (Raw: \":channel\")",
+            "tool_line": 739
+          }
+        },
+        "application_permission": null,
+        "actions": [
+          {
+            "value": "com.taobao.accs.intent.action.COMMAND",
+            "raw": "\"com.taobao.accs.intent.action.COMMAND\" (Raw: \"com.taobao.accs.intent.action.COMMAND\")",
+            "tool_line": 742
+          },
+          {
+            "value": "com.taobao.accs.intent.action.START_FROM_AGOO",
+            "raw": "\"com.taobao.accs.intent.action.START_FROM_AGOO\" (Raw: \"com.taobao.accs.intent.action.START_FROM_AGOO\")",
+            "tool_line": 745
+          }
+        ],
+        "sms_actions": [],
+        "evidence_id": "M1_P05_R002"
+      },
+      {
+        "kind": "manifest_receiver_declaration",
+        "tool_line": 769,
+        "attributes": {
+          "android:name": {
+            "value": "com.taobao.agoo.AgooCommondReceiver",
+            "raw": "\"com.taobao.agoo.AgooCommondReceiver\" (Raw: \"com.taobao.agoo.AgooCommondReceiver\")",
+            "tool_line": 770
+          },
+          "android:exported": {
+            "value": null,
+            "raw": "(type 0x12)0xffffffff",
+            "tool_line": 771
+          },
+          "android:process": {
+            "value": ":channel",
+            "raw": "\":channel\" (Raw: \":channel\")",
+            "tool_line": 772
+          }
+        },
+        "application_permission": null,
+        "actions": [
+          {
+            "value": "com.zmlc.zm_app.intent.action.COMMAND",
+            "raw": "\"com.zmlc.zm_app.intent.action.COMMAND\" (Raw: \"com.zmlc.zm_app.intent.action.COMMAND\")",
+            "tool_line": 775
+          },
+          {
+            "value": "android.intent.action.PACKAGE_REMOVED",
+            "raw": "\"android.intent.action.PACKAGE_REMOVED\" (Raw: \"android.intent.action.PACKAGE_REMOVED\")",
+            "tool_line": 778
+          }
+        ],
+        "sms_actions": [],
+        "evidence_id": "M1_P05_R003"
+      },
+      {
+        "kind": "manifest_receiver_declaration",
+        "tool_line": 788,
+        "attributes": {
+          "android:name": {
+            "value": "com.umeng.message.NotificationProxyBroadcastReceiver",
+            "raw": "\"com.umeng.message.NotificationProxyBroadcastReceiver\" (Raw: \"com.umeng.message.NotificationProxyBroadcastReceiver\")",
+            "tool_line": 789
+          },
+          "android:exported": {
+            "value": null,
+            "raw": "(type 0x12)0x0",
+            "tool_line": 790
+          }
+        },
+        "application_permission": null,
+        "actions": [],
+        "sms_actions": [],
+        "evidence_id": "M1_P05_R004"
+      }
+    ],
+    "receiver_count": 4,
+    "sms_receiver_count": 0,
+    "limitations": [
+      "Khai báo receiver và intent-filter không chứng minh receiver đã nhận SMS.",
+      "Không tìm thấy khai báo không loại trừ đăng ký receiver động trong mã.",
+      "Thuộc tính vắng mặt hoặc tham chiếu tài nguyên chưa được suy diễn thành giá trị hiệu lực.",
+      "Vị trí là dòng đầu ra aapt, không phải số dòng Java hay XML nguồn."
+    ],
+    "apk_sha256": "158854499cba133371c303e33b8b784d64f693ce3cec66d487b87b0e7ef8b2ac",
+    "artifact": "research_v3\\manifest_sources\\P05_xmltree.txt",
+    "artifact_sha256": "3501ac8dbe36569411c6d3554759f4e7dc63ad70fb23ab0e3e1f3a74b97531ab",
+    "aapt_sha256": "c528418af0c5152650d9532485f371e8eed98e1436d1ab1a197580b97917b561"
+  },
+  "P06": {
+    "status": "OK",
+    "sms_action_scope": [
+      "android.provider.Telephony.SMS_DELIVER",
+      "android.provider.Telephony.SMS_RECEIVED",
+      "android.provider.Telephony.WAP_PUSH_DELIVER",
+      "android.provider.Telephony.WAP_PUSH_RECEIVED"
+    ],
+    "package": {
+      "value": "com.ircloud.ydh.agents.ydh02496529",
+      "raw": "\"com.ircloud.ydh.agents.ydh02496529\" (Raw: \"com.ircloud.ydh.agents.ydh02496529\")",
+      "tool_line": 3
+    },
+    "receivers": [
+      {
+        "kind": "manifest_receiver_declaration",
+        "tool_line": 246,
+        "attributes": {
+          "android:name": {
+            "value": "com.ircloud.ydh.agents.receiver.PushMsgBroadcastReceiver",
+            "raw": "\"com.ircloud.ydh.agents.receiver.PushMsgBroadcastReceiver\" (Raw: \"com.ircloud.ydh.agents.receiver.PushMsgBroadcastReceiver\")",
+            "tool_line": 247
+          },
+          "android:exported": {
+            "value": null,
+            "raw": "(type 0x12)0x0",
+            "tool_line": 248
+          }
+        },
+        "application_permission": null,
+        "actions": [
+          {
+            "value": "push_notification_broadcast",
+            "raw": "\"push_notification_broadcast\" (Raw: \"push_notification_broadcast\")",
+            "tool_line": 251
+          }
+        ],
+        "sms_actions": [],
+        "evidence_id": "M1_P06_R001"
+      },
+      {
+        "kind": "manifest_receiver_declaration",
+        "tool_line": 304,
+        "attributes": {
+          "android:name": {
+            "value": "com.igexin.sdk.PushReceiver",
+            "raw": "\"com.igexin.sdk.PushReceiver\" (Raw: \"com.igexin.sdk.PushReceiver\")",
+            "tool_line": 305
+          }
+        },
+        "application_permission": null,
+        "actions": [
+          {
+            "value": "android.intent.action.BOOT_COMPLETED",
+            "raw": "\"android.intent.action.BOOT_COMPLETED\" (Raw: \"android.intent.action.BOOT_COMPLETED\")",
+            "tool_line": 308
+          },
+          {
+            "value": "android.net.conn.CONNECTIVITY_CHANGE",
+            "raw": "\"android.net.conn.CONNECTIVITY_CHANGE\" (Raw: \"android.net.conn.CONNECTIVITY_CHANGE\")",
+            "tool_line": 310
+          },
+          {
+            "value": "android.intent.action.USER_PRESENT",
+            "raw": "\"android.intent.action.USER_PRESENT\" (Raw: \"android.intent.action.USER_PRESENT\")",
+            "tool_line": 312
+          },
+          {
+            "value": "com.igexin.sdk.action.refreshls",
+            "raw": "\"com.igexin.sdk.action.refreshls\" (Raw: \"com.igexin.sdk.action.refreshls\")",
+            "tool_line": 314
+          },
+          {
+            "value": "android.intent.action.MEDIA_MOUNTED",
+            "raw": "\"android.intent.action.MEDIA_MOUNTED\" (Raw: \"android.intent.action.MEDIA_MOUNTED\")",
+            "tool_line": 316
+          },
+          {
+            "value": "android.intent.action.ACTION_POWER_CONNECTED",
+            "raw": "\"android.intent.action.ACTION_POWER_CONNECTED\" (Raw: \"android.intent.action.ACTION_POWER_CONNECTED\")",
+            "tool_line": 318
+          },
+          {
+            "value": "android.intent.action.ACTION_POWER_DISCONNECTED",
+            "raw": "\"android.intent.action.ACTION_POWER_DISCONNECTED\" (Raw: \"android.intent.action.ACTION_POWER_DISCONNECTED\")",
+            "tool_line": 320
+          }
+        ],
+        "sms_actions": [],
+        "evidence_id": "M1_P06_R002"
+      }
+    ],
+    "receiver_count": 2,
+    "sms_receiver_count": 0,
+    "limitations": [
+      "Khai báo receiver và intent-filter không chứng minh receiver đã nhận SMS.",
+      "Không tìm thấy khai báo không loại trừ đăng ký receiver động trong mã.",
+      "Thuộc tính vắng mặt hoặc tham chiếu tài nguyên chưa được suy diễn thành giá trị hiệu lực.",
+      "Vị trí là dòng đầu ra aapt, không phải số dòng Java hay XML nguồn."
+    ],
+    "apk_sha256": "1dddab3ccb6f1f1957a4a723d5260fd4066681738dd85e0a31d777a44cf06336",
+    "artifact": "research_v3\\manifest_sources\\P06_xmltree.txt",
+    "artifact_sha256": "f70c97e2d09a1788a02a7df91babfa99d892315588f81fa3d5bb286f7fe3dfea",
+    "aapt_sha256": "c528418af0c5152650d9532485f371e8eed98e1436d1ab1a197580b97917b561"
+  }
+}
